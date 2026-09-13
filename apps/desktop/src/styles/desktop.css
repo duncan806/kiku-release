@@ -1,0 +1,33 @@
+/*
+ * Electron-window-specific styling.
+ *
+ * The window is transparent and frameless, so the page must not paint a
+ * background of its own - anything opaque here would show up as a rectangle
+ * floating on the desktop.
+ */
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+}
+
+body {
+  overflow: hidden;
+  /* Nothing in the mascot is meant to be selected or dragged as text. */
+  user-select: none;
+  cursor: default;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.kiku-boot {
+  flex: 1;
+}

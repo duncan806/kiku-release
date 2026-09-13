@@ -1,0 +1,65 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build output
+dist/
+out/
+build/
+release/
+*.tsbuildinfo
+
+# caches
+.vite/
+.eslintcache
+.cache/
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Credentials. Never commit these, even temporarily. Listed explicitly because
+# a file called TEMP_SECRET.md is exactly the kind of thing that gets staged by
+# a distracted `git add -A`.
+TEMP_SECRET.md
+*.pem
+*.key
+id_rsa*
+.ssh/
+
+# environment
+.env
+.env.*
+!.env.example
+
+# editors
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.vscode/*
+!.vscode/extensions.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Vendored models. Downloadable with `pnpm fetch:model`, too large to commit,
+# and not ours to redistribute.
+assets/models/
+
+# Calibration dataset (ESC-50, ~600 MB, CC BY-NC). Development input only,
+# fetched with `pnpm fetch:dataset`, never shipped.
+assets/datasets/
+
+# Kiku: never commit captured audio. Audio must not be written to disk at all;
+# this entry exists as a last line of defence, not as a permitted location.
+*.wav
+*.mp3
+*.ogg
+*.webm
+*.flac
+*.m4a
+!assets/demo-audio/README.md

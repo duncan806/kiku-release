@@ -1,0 +1,12 @@
+export { KikuStage } from './components/KikuStage.tsx';
+export { MascotFigure } from './components/MascotFigure.tsx';
+export { STATE_LABELS } from './components/mascotLabels.ts';
+export { SpeechBubble } from './components/SpeechBubble.tsx';
+export { ListeningBadge } from './components/ListeningBadge.tsx';
+export { RecognitionBadge } from './components/RecognitionBadge.tsx';
+export { FeedbackPrompt } from './components/FeedbackPrompt.tsx';
+export { DevControls } from './components/DevControls.tsx';
+export { EventLogList } from './components/EventLogList.tsx';
+export { HistoryPanel } from './components/HistoryPanel.tsx';
+export { useKikuRuntime } from './hooks/useKikuRuntime.ts';
+export type { KikuStageProps } from './components/KikuStage.tsx';

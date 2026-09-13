@@ -1,0 +1,954 @@
+/*
+ * Kiku shared styles.
+ *
+ * The stage background is transparent so the Electron window shows only the
+ * mascot. Hosts (apps/web) that want a backdrop paint it themselves.
+ */
+
+.kiku-stage {
+  --kiku-fg: #1f2430;
+  --kiku-muted: #6b7280;
+  /* Near-opaque on purpose. The window is transparent, so anything translucent
+     here sits directly on top of whatever is on the desktop - and at 0.92 you
+     could read a chat window straight through the panel. For a user whose only
+     channel is visual, legibility beats lightness. `backdrop-filter` is not an
+     option: Electron does not composite the desktop into the page, so there is
+     nothing behind this to blur. */
+  --kiku-surface: rgba(255, 255, 255, 0.97);
+  --kiku-raised: #ffffff;
+  --kiku-border: rgba(31, 36, 48, 0.14);
+  --kiku-sunken: rgba(31, 36, 48, 0.05);
+  --kiku-accent: #3b82f6;
+  --kiku-urgency-3: #dc2626;
+  --kiku-urgency-2: #2563eb;
+  --kiku-ok: #16a34a;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  /* The window is short and the mascot is the point of it. Clamp the stage and
+     let the panel scroll, so extra content (a question, the dev tools) can
+     never push the mascot out of view. */
+  max-height: 100%;
+  min-height: 0;
+  padding: 12px;
+  font-family: 'Pretendard', 'Malgun Gothic', 'Segoe UI', system-ui, sans-serif;
+  color: var(--kiku-fg);
+  background: transparent;
+}
+
+/*
+ * Dark desktops.
+ *
+ * A floating panel sits on whatever the user has open, so it has to work on
+ * both. Only the tokens change; every rule below is written against them.
+ */
+@media (prefers-color-scheme: dark) {
+  .kiku-stage {
+    --kiku-fg: #e8eaf0;
+    --kiku-muted: #9aa3b2;
+    --kiku-surface: rgba(28, 31, 40, 0.97);
+    --kiku-raised: #272b36;
+    --kiku-border: rgba(232, 234, 240, 0.16);
+    --kiku-sunken: rgba(232, 234, 240, 0.07);
+    --kiku-accent: #60a5fa;
+    --kiku-urgency-3: #f87171;
+    --kiku-urgency-2: #60a5fa;
+    --kiku-ok: #4ade80;
+  }
+}
+
+/* The Electron window is frameless, so the mascot itself is the drag handle.
+   `grab` is the only affordance saying so - without it the mascot looks fixed
+   and the window looks stuck wherever it started. */
+.kiku-stage[data-draggable='true'] .kiku-stage__mascot {
+  -webkit-app-region: drag;
+  cursor: grab;
+}
+
+.kiku-stage[data-draggable='true'] .kiku-stage__mascot:active {
+  cursor: grabbing;
+}
+
+.kiku-stage[data-draggable='true'] button,
+.kiku-stage[data-draggable='true'] input {
+  -webkit-app-region: no-drag;
+  cursor: default;
+}
+
+/* Keyboard users need to see where they are; the default outline disappears
+   against the mascot's own colours. */
+.kiku-stage :focus-visible {
+  outline: 2px solid var(--kiku-accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.kiku-stage__mascot {
+  position: relative;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  min-height: 190px;
+}
+
+/* --- mascot ---------------------------------------------------------------- */
+
+.kiku-mascot {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 120px;
+  height: 120px;
+}
+
+.kiku-mascot__body {
+  position: relative;
+  width: 104px;
+  height: 96px;
+  border-radius: 46% 46% 42% 42% / 52% 52% 40% 40%;
+  background: linear-gradient(160deg, #fff6e0 0%, #ffd9a0 100%);
+  box-shadow:
+    0 10px 24px rgba(31, 36, 48, 0.18),
+    inset 0 -6px 12px rgba(214, 148, 60, 0.18);
+  transform-origin: 50% 90%;
+  animation: kiku-breathe 3.6s ease-in-out infinite;
+}
+
+.kiku-mascot__ear {
+  position: absolute;
+  top: -12px;
+  width: 26px;
+  height: 30px;
+  border-radius: 50% 50% 40% 40%;
+  background: linear-gradient(160deg, #ffe9bf, #f7c27a);
+  transition: transform 220ms ease;
+}
+
+.kiku-mascot__ear--left {
+  left: 8px;
+  transform: rotate(-16deg);
+}
+
+.kiku-mascot__ear--right {
+  right: 8px;
+  transform: rotate(16deg);
+}
+
+.kiku-mascot__face {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+.kiku-mascot__eye {
+  position: absolute;
+  top: 42px;
+  width: 11px;
+  height: 13px;
+  border-radius: 50%;
+  background: #33302c;
+  transition:
+    height 160ms ease,
+    transform 160ms ease;
+}
+
+.kiku-mascot__eye--left {
+  left: 28px;
+}
+
+.kiku-mascot__eye--right {
+  right: 28px;
+}
+
+.kiku-mascot__mouth {
+  position: absolute;
+  top: 64px;
+  width: 18px;
+  height: 9px;
+  border-radius: 0 0 12px 12px;
+  background: #33302c;
+  transition:
+    height 160ms ease,
+    border-radius 160ms ease;
+}
+
+.kiku-mascot__shadow {
+  position: absolute;
+  bottom: -2px;
+  width: 78px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(31, 36, 48, 0.16);
+  filter: blur(2px);
+}
+
+/* --- per-state behaviour ---------------------------------------------------- */
+
+.kiku-mascot[data-state='sleeping'] .kiku-mascot__body {
+  filter: saturate(0.55);
+  animation-duration: 5.5s;
+}
+
+.kiku-mascot[data-state='sleeping'] .kiku-mascot__eye {
+  height: 3px;
+  border-radius: 3px;
+}
+
+.kiku-mascot[data-state='sleeping'] .kiku-mascot__ear--left {
+  transform: rotate(-38deg);
+}
+
+.kiku-mascot[data-state='sleeping'] .kiku-mascot__ear--right {
+  transform: rotate(38deg);
+}
+
+.kiku-mascot[data-state='alert'] .kiku-mascot__ear--left {
+  transform: rotate(-4deg) translateY(-3px);
+}
+
+.kiku-mascot[data-state='alert'] .kiku-mascot__ear--right {
+  transform: rotate(4deg) translateY(-3px);
+}
+
+.kiku-mascot[data-state='startle'] .kiku-mascot__body {
+  animation: kiku-startle 420ms ease-in-out 2;
+}
+
+.kiku-mascot[data-state='startle'] .kiku-mascot__eye {
+  height: 17px;
+  transform: scaleX(1.15);
+}
+
+.kiku-mascot[data-state='startle'] .kiku-mascot__mouth {
+  height: 14px;
+  border-radius: 50%;
+}
+
+.kiku-mascot[data-state='run_to_door'] .kiku-mascot__body {
+  animation: kiku-run 520ms ease-in-out infinite;
+}
+
+.kiku-mascot[data-state='turn_around'] .kiku-mascot__body {
+  animation: kiku-turn 900ms ease-in-out;
+}
+
+.kiku-mascot[data-state='sign'] .kiku-mascot__body {
+  animation: kiku-nod 700ms ease-in-out 2;
+}
+
+.kiku-mascot[data-state='missed'] .kiku-mascot__body {
+  filter: saturate(0.7) brightness(0.96);
+}
+
+.kiku-mascot[data-state='missed'] .kiku-mascot__mouth {
+  height: 4px;
+  border-radius: 12px 12px 0 0;
+}
+
+@keyframes kiku-breathe {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.035);
+  }
+}
+
+@keyframes kiku-startle {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-10px) rotate(-5deg);
+  }
+  75% {
+    transform: translateY(-4px) rotate(5deg);
+  }
+}
+
+@keyframes kiku-run {
+  0%,
+  100% {
+    transform: translateX(-9px) rotate(-6deg);
+  }
+  50% {
+    transform: translateX(9px) rotate(6deg);
+  }
+}
+
+@keyframes kiku-turn {
+  0%,
+  100% {
+    transform: rotateY(0deg);
+  }
+  50% {
+    transform: rotateY(180deg);
+  }
+}
+
+@keyframes kiku-nod {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(7px);
+  }
+}
+
+/* Respect the OS setting; the mascot must stay readable without motion. */
+@media (prefers-reduced-motion: reduce) {
+  .kiku-mascot__body,
+  .kiku-mascot__ear,
+  .kiku-bubble__inner {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* --- speech bubble ---------------------------------------------------------- */
+
+.kiku-bubble {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-height: 44px;
+}
+
+.kiku-bubble[data-visible='false'] {
+  visibility: hidden;
+}
+
+.kiku-bubble__inner {
+  position: relative;
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  max-width: 260px;
+  padding: 9px 14px;
+  border: 1px solid var(--kiku-border);
+  border-radius: 14px;
+  background: var(--kiku-surface);
+  box-shadow: 0 6px 18px rgba(31, 36, 48, 0.16);
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  animation: kiku-pop 180ms ease-out;
+}
+
+.kiku-bubble__inner::after {
+  content: '';
+  position: absolute;
+  bottom: -7px;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  transform: translateX(-50%) rotate(45deg);
+  border-right: 1px solid var(--kiku-border);
+  border-bottom: 1px solid var(--kiku-border);
+  background: var(--kiku-surface);
+}
+
+.kiku-bubble__text {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  word-break: keep-all;
+}
+
+.kiku-bubble__hint {
+  font-size: 11px;
+  color: var(--kiku-muted);
+  white-space: nowrap;
+}
+
+.kiku-bubble[data-urgency='2'] .kiku-bubble__inner {
+  border-color: var(--kiku-urgency-2);
+}
+
+.kiku-bubble[data-urgency='3'] .kiku-bubble__inner {
+  border-color: var(--kiku-urgency-3);
+  box-shadow: 0 6px 18px rgba(220, 38, 38, 0.28);
+}
+
+@keyframes kiku-pop {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* --- panel ------------------------------------------------------------------ */
+
+.kiku-stage__panel {
+  display: flex;
+  flex-direction: column;
+  flex: 0 1 auto;
+  gap: 10px;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 10px 12px;
+  border: 1px solid var(--kiku-border);
+  border-radius: 12px;
+  background: var(--kiku-surface);
+  box-shadow: 0 4px 14px rgba(31, 36, 48, 0.1);
+  font-size: 12px;
+}
+
+.kiku-stage__state {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin: 0;
+  color: var(--kiku-muted);
+}
+
+.kiku-stage__state code {
+  padding: 1px 5px;
+  border-radius: 5px;
+  background: var(--kiku-sunken);
+  font-size: 11px;
+}
+
+.kiku-listening {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.kiku-listening__toggle {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  align-self: flex-start;
+  padding: 5px 11px;
+  border: 1px solid var(--kiku-border);
+  border-radius: 999px;
+  background: var(--kiku-raised);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.kiku-listening__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--kiku-muted);
+}
+
+.kiku-listening__toggle[data-listening='true'] .kiku-listening__dot {
+  background: var(--kiku-ok);
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.18);
+}
+
+.kiku-listening__error {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #b45309;
+}
+
+/* --- dev panel -------------------------------------------------------------- */
+
+.kiku-dev {
+  padding-top: 9px;
+  border-top: 1px dashed var(--kiku-border);
+}
+
+.kiku-dev__title {
+  margin: 0 0 7px;
+  font-size: 10px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--kiku-muted);
+}
+
+.kiku-dev__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+  gap: 6px;
+}
+
+.kiku-dev__button {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 6px 8px;
+  border: 1px solid var(--kiku-border);
+  border-radius: 8px;
+  background: var(--kiku-raised);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.kiku-dev__button:hover {
+  border-color: var(--kiku-accent);
+}
+
+.kiku-dev__button--reset {
+  border-style: dashed;
+}
+
+.kiku-dev__label {
+  font-size: 9px;
+  font-weight: 400;
+  color: var(--kiku-muted);
+}
+
+/* --- event log -------------------------------------------------------------- */
+
+.kiku-log {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  max-height: 132px;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+  font-size: 11px;
+}
+
+.kiku-log__empty {
+  margin: 0;
+  font-size: 11px;
+  color: var(--kiku-muted);
+}
+
+.kiku-log__row {
+  display: grid;
+  grid-template-columns: 54px 1fr auto auto;
+  gap: 6px;
+  align-items: baseline;
+  padding: 3px 6px;
+  border-radius: 6px;
+  background: var(--kiku-sunken);
+}
+
+.kiku-log__row[data-urgency='3'] {
+  background: rgba(220, 38, 38, 0.09);
+}
+
+.kiku-log__time,
+.kiku-log__group,
+.kiku-log__confidence {
+  color: var(--kiku-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.kiku-log__label {
+  font-weight: 600;
+}
+
+.kiku-log__action {
+  display: none;
+}
+
+/* --- feedback prompt --------------------------------------------------------- */
+
+/*
+ * Kiku asking a question. Styled as speech, not as a system dialog: it is the
+ * mascot talking, and it must never read as an error or a permission request.
+ */
+.kiku-ask {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--kiku-accent);
+  border-radius: 12px;
+  background: var(--kiku-surface);
+  box-shadow: 0 6px 18px rgba(59, 130, 246, 0.18);
+  animation: kiku-pop 180ms ease-out;
+}
+
+.kiku-ask[data-reason='unknown-sound'] {
+  border-color: #d97706;
+}
+
+.kiku-ask__header {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.kiku-ask__question {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.45;
+  word-break: keep-all;
+}
+
+.kiku-ask__close {
+  flex: none;
+  padding: 0 4px;
+  border: 0;
+  background: none;
+  color: var(--kiku-muted);
+  font: inherit;
+  font-size: 12px;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.kiku-ask__suggestion {
+  margin: 0;
+  padding: 5px 9px;
+  border-radius: 8px;
+  background: var(--kiku-sunken);
+  font-size: 12px;
+  color: var(--kiku-fg);
+  word-break: keep-all;
+}
+
+.kiku-ask__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.kiku-ask__button {
+  padding: 5px 11px;
+  border: 1px solid var(--kiku-border);
+  border-radius: 999px;
+  background: var(--kiku-raised);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.kiku-ask__button:hover:not(:disabled) {
+  border-color: var(--kiku-accent);
+}
+
+.kiku-ask__button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.kiku-ask__button--primary {
+  border-color: transparent;
+  background: var(--kiku-accent);
+  color: #fff;
+}
+
+.kiku-ask__naming {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.kiku-ask__label {
+  font-size: 11px;
+  color: var(--kiku-muted);
+}
+
+.kiku-ask__input {
+  padding: 6px 9px;
+  border: 1px solid var(--kiku-border);
+  border-radius: 8px;
+  background: var(--kiku-raised);
+  font: inherit;
+  font-size: 13px;
+}
+
+.kiku-ask__input:focus {
+  outline: 2px solid var(--kiku-accent);
+  outline-offset: 1px;
+}
+
+/* The privacy note is part of the interaction, not fine print to be skipped. */
+.kiku-ask__note {
+  margin: 0;
+  font-size: 10px;
+  line-height: 1.45;
+  color: var(--kiku-muted);
+  word-break: keep-all;
+}
+
+/* --- recognition status ------------------------------------------------------ */
+
+.kiku-recognition {
+  display: flex;
+  gap: 6px;
+  align-items: baseline;
+  margin: 0;
+  font-size: 11px;
+  color: var(--kiku-muted);
+}
+
+.kiku-recognition__label {
+  flex: none;
+}
+
+.kiku-recognition__value {
+  display: inline-flex;
+  gap: 5px;
+  align-items: baseline;
+  flex-wrap: wrap;
+  font-weight: 600;
+  color: var(--kiku-fg);
+}
+
+.kiku-recognition[data-degraded='true'] .kiku-recognition__value {
+  color: #b45309;
+}
+
+.kiku-recognition__hint {
+  padding: 0 5px;
+  border-radius: 4px;
+  background: rgba(180, 83, 9, 0.12);
+  font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.kiku-recognition__taught {
+  padding: 0 5px;
+  border-radius: 999px;
+  background: rgba(22, 163, 74, 0.14);
+  color: #15803d;
+  font-size: 10px;
+}
+
+/* --- urgency salience -------------------------------------------------------- */
+
+/*
+ * For a deaf user the visual treatment IS the alert - there is no loudness to
+ * carry it. So urgency 3 has to be unmistakably different from urgency 1 at a
+ * glance and from the corner of the eye, not one border colour apart.
+ *
+ * The bubble grows, gains a coloured ring, and pulses. Under reduced motion the
+ * pulse is replaced by a permanently strong ring rather than dropped, because
+ * removing the animation must not remove the signal.
+ */
+.kiku-bubble[data-urgency='3'] .kiku-bubble__inner {
+  border-width: 2px;
+  box-shadow:
+    0 0 0 4px color-mix(in srgb, var(--kiku-urgency-3) 22%, transparent),
+    0 8px 22px rgba(220, 38, 38, 0.3);
+  animation:
+    kiku-pop 180ms ease-out,
+    kiku-urgent 1.4s ease-in-out 3 180ms;
+}
+
+.kiku-bubble[data-urgency='3'] .kiku-bubble__text {
+  font-size: 15px;
+}
+
+.kiku-bubble[data-urgency='1'] .kiku-bubble__inner {
+  box-shadow: 0 3px 10px rgba(31, 36, 48, 0.12);
+}
+
+@keyframes kiku-urgent {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 4px color-mix(in srgb, var(--kiku-urgency-3) 22%, transparent),
+      0 8px 22px rgba(220, 38, 38, 0.3);
+  }
+  50% {
+    box-shadow:
+      0 0 0 9px color-mix(in srgb, var(--kiku-urgency-3) 8%, transparent),
+      0 8px 22px rgba(220, 38, 38, 0.16);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kiku-bubble[data-urgency='3'] .kiku-bubble__inner {
+    animation: none;
+    box-shadow:
+      0 0 0 5px color-mix(in srgb, var(--kiku-urgency-3) 26%, transparent),
+      0 8px 22px rgba(220, 38, 38, 0.3);
+  }
+}
+
+/* --- history ----------------------------------------------------------------- */
+
+.kiku-history {
+  border-top: 1px solid var(--kiku-border);
+  padding-top: 8px;
+}
+
+.kiku-history__toggle {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  width: 100%;
+  padding: 3px 2px;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 12px;
+  color: var(--kiku-fg);
+  text-align: left;
+  cursor: pointer;
+}
+
+.kiku-history__title {
+  font-weight: 600;
+}
+
+.kiku-history__count {
+  color: var(--kiku-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* The whole point of the collapsed state: answer "did I miss anything?"
+   without being opened. */
+.kiku-history__badge {
+  min-width: 18px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--kiku-urgency-2);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.kiku-history__chevron {
+  margin-left: auto;
+  color: var(--kiku-muted);
+}
+
+/* --- click-through notice ---------------------------------------------------- */
+
+/*
+ * In click-through mode nothing in this window responds to a click. Unresponsive
+ * UI with no explanation reads as broken, so say what is happening and where the
+ * way out is - the tray, which is the only thing still clickable.
+ */
+.kiku-stage__passthrough {
+  margin: 0;
+  padding: 6px 9px;
+  border: 1px dashed var(--kiku-border);
+  border-radius: 8px;
+  background: var(--kiku-sunken);
+  font-size: 11px;
+  line-height: 1.45;
+  color: var(--kiku-muted);
+  word-break: keep-all;
+}
+
+/* --- log rows ---------------------------------------------------------------- */
+
+/* The model's own English label stays reachable as a tooltip rather than sitting
+   in front of a Korean reader. */
+.kiku-log__raw {
+  display: block;
+  font-size: 9px;
+  font-weight: 400;
+  color: var(--kiku-muted);
+}
+
+.kiku-log__row[data-feedback='correct'] {
+  border-left: 2px solid var(--kiku-ok);
+}
+
+.kiku-log__row[data-feedback='wrong'] {
+  border-left: 2px solid var(--kiku-urgency-3);
+  opacity: 0.72;
+}
+
+/* --- window controls --------------------------------------------------------- */
+
+.kiku-stage__row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.kiku-controls {
+  position: relative;
+  flex: none;
+}
+
+.kiku-controls__trigger {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: none;
+  font: inherit;
+  font-size: 15px;
+  line-height: 1;
+  color: var(--kiku-muted);
+  cursor: pointer;
+}
+
+.kiku-controls__trigger:hover,
+.kiku-controls__trigger[aria-expanded='true'] {
+  border-color: var(--kiku-border);
+  background: var(--kiku-sunken);
+  color: var(--kiku-fg);
+}
+
+.kiku-controls__menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  min-width: 152px;
+  padding: 4px;
+  border: 1px solid var(--kiku-border);
+  border-radius: 10px;
+  background: var(--kiku-raised);
+  box-shadow: 0 8px 24px rgba(31, 36, 48, 0.22);
+}
+
+.kiku-controls__item {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 7px 9px;
+  border: 0;
+  border-radius: 7px;
+  background: none;
+  font: inherit;
+  font-size: 12px;
+  color: var(--kiku-fg);
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.kiku-controls__item:hover {
+  background: var(--kiku-sunken);
+}
+
+.kiku-controls__item--danger {
+  color: var(--kiku-urgency-3);
+}
+
+.kiku-controls__check {
+  font-size: 10px;
+  color: var(--kiku-muted);
+}

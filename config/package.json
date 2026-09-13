@@ -1,0 +1,10 @@
+{
+  "name": "@kiku/behavior-config",
+  "version": "0.0.1",
+  "private": true,
+  "description": "The single source of truth for Kiku's sound-to-behaviour mapping.",
+  "type": "module",
+  "exports": {
+    ".": "./behavior.json"
+  }
+}

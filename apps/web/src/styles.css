@@ -1,0 +1,58 @@
+/* Page chrome for the browser demo only. The mascot styles live in @kiku/ui. */
+
+:root {
+  color-scheme: light;
+  font-family: 'Pretendard', 'Malgun Gothic', 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 20% 0%, #eef3ff 0%, #f7f7f9 55%, #f1f2f5 100%);
+  color: #1f2430;
+}
+
+.demo {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  min-height: 100vh;
+  padding: 48px 20px;
+  box-sizing: border-box;
+}
+
+.demo__header {
+  max-width: 520px;
+  text-align: center;
+}
+
+.demo__title {
+  margin: 0 0 8px;
+  font-size: 32px;
+  letter-spacing: -0.02em;
+}
+
+.demo__subtitle {
+  margin: 0 0 12px;
+  line-height: 1.65;
+  color: #4b5563;
+  word-break: keep-all;
+}
+
+.demo__disclaimer {
+  display: inline-block;
+  margin: 0;
+  padding: 8px 14px;
+  border: 1px solid rgba(180, 83, 9, 0.25);
+  border-radius: 10px;
+  background: rgba(251, 191, 36, 0.12);
+  font-size: 13px;
+  line-height: 1.5;
+  color: #92400e;
+  word-break: keep-all;
+}
+
+.demo__stage {
+  width: 100%;
+  max-width: 380px;
+}

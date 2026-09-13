@@ -1,0 +1,801 @@
+filename,category,expected_group,rms,top_label,top_score,top_is_ambient,event_label,event_score,predicted_group
+1-100032-A-0.wav,dog,animal,0.04135,"Silence",1.0000,true,"Dog",0.5878,animal
+1-110389-A-0.wav,dog,animal,0.03454,"Silence",1.0000,true,"Animal",0.9928,animal
+1-30226-A-0.wav,dog,animal,0.03642,"Animal",0.9917,false,"Animal",0.9917,animal
+1-30344-A-0.wav,dog,animal,0.08868,"Animal",0.9983,false,"Animal",0.9983,animal
+1-32318-A-0.wav,dog,animal,0.13231,"Animal",0.9964,false,"Animal",0.9964,animal
+1-59513-A-0.wav,dog,animal,0.12244,"Animal",0.9975,false,"Animal",0.9975,animal
+1-85362-A-0.wav,dog,animal,0.07643,"Animal",0.9969,false,"Animal",0.9969,animal
+1-97392-A-0.wav,dog,animal,0.08021,"Silence",1.0000,true,"Animal",0.9988,animal
+2-114280-A-0.wav,dog,animal,0.13947,"Animal",0.9993,false,"Animal",0.9993,animal
+2-114587-A-0.wav,dog,animal,0.11178,"Animal",0.9867,false,"Animal",0.9867,animal
+2-116400-A-0.wav,dog,animal,0.08541,"Animal",0.9861,false,"Animal",0.9861,animal
+2-117271-A-0.wav,dog,animal,0.21828,"Animal",0.9994,false,"Animal",0.9994,animal
+2-118072-A-0.wav,dog,animal,0.08004,"Silence",1.0000,true,"Dog",0.8201,animal
+2-118964-A-0.wav,dog,animal,0.19970,"Silence",1.0000,true,"Animal",0.9971,animal
+2-122104-A-0.wav,dog,animal,0.07310,"Animal",0.9993,false,"Animal",0.9993,animal
+2-122104-B-0.wav,dog,animal,0.09058,"Animal",0.9957,false,"Animal",0.9957,animal
+1-100038-A-14.wav,chirping_birds,,0.05977,"Animal",0.9003,false,"Animal",0.9003,animal
+1-34495-A-14.wav,chirping_birds,,0.08399,"Animal",0.9971,false,"Animal",0.9971,animal
+1-34497-A-14.wav,chirping_birds,,0.02474,"Insect",0.9976,false,"Insect",0.9976,
+1-38559-A-14.wav,chirping_birds,,0.01118,"Wild animals",0.9084,false,"Wild animals",0.9084,
+1-38560-A-14.wav,chirping_birds,,0.00760,"Wild animals",0.9808,false,"Wild animals",0.9808,
+1-46040-A-14.wav,chirping_birds,,0.00991,"Animal",0.8769,false,"Animal",0.8769,animal
+1-54918-A-14.wav,chirping_birds,,0.04033,"Bird",0.9808,false,"Bird",0.9808,
+1-54918-B-14.wav,chirping_birds,,0.03304,"Animal",0.9881,false,"Animal",0.9881,animal
+2-108760-A-14.wav,chirping_birds,,0.04097,"Bird",0.8641,false,"Bird",0.8641,
+2-108760-B-14.wav,chirping_birds,,0.04111,"Vehicle",0.5225,false,"Vehicle",0.5225,
+2-108761-A-14.wav,chirping_birds,,0.01833,"Animal",0.6653,false,"Animal",0.6653,animal
+2-122616-A-14.wav,chirping_birds,,0.05812,"Animal",0.9937,false,"Animal",0.9937,animal
+2-72547-A-14.wav,chirping_birds,,0.08112,"Animal",0.9963,false,"Animal",0.9963,animal
+2-72547-B-14.wav,chirping_birds,,0.00717,"Bird",0.9704,false,"Bird",0.9704,
+2-72547-C-14.wav,chirping_birds,,0.00961,"Animal",0.8528,false,"Animal",0.8528,animal
+2-72547-D-14.wav,chirping_birds,,0.01910,"Animal",0.9330,false,"Animal",0.9330,animal
+1-100210-A-36.wav,vacuum_cleaner,,0.26761,"Jet engine",0.9324,false,"Jet engine",0.9324,
+1-100210-B-36.wav,vacuum_cleaner,,0.27462,"Jet engine",0.8587,false,"Jet engine",0.8587,
+1-19840-A-36.wav,vacuum_cleaner,,0.02616,"Air conditioning",0.6772,false,"Air conditioning",0.6772,
+1-19872-A-36.wav,vacuum_cleaner,,0.10266,"Vehicle",0.7973,false,"Vehicle",0.7973,
+1-19872-B-36.wav,vacuum_cleaner,,0.07673,"Vehicle",0.9804,false,"Vehicle",0.9804,
+1-46744-A-36.wav,vacuum_cleaner,,0.43585,"Vehicle",0.8420,false,"Vehicle",0.8420,
+1-60460-A-36.wav,vacuum_cleaner,,0.07347,"Vacuum cleaner",0.9491,false,"Vacuum cleaner",0.9491,
+1-79236-A-36.wav,vacuum_cleaner,,0.19706,"Vacuum cleaner",0.9826,false,"Vacuum cleaner",0.9826,
+2-106072-A-36.wav,vacuum_cleaner,,0.33639,"Vacuum cleaner",0.9726,false,"Vacuum cleaner",0.9726,
+2-106073-A-36.wav,vacuum_cleaner,,0.24232,"Vacuum cleaner",0.9455,false,"Vacuum cleaner",0.9455,
+2-122820-A-36.wav,vacuum_cleaner,,0.16205,"Vacuum cleaner",0.9982,false,"Vacuum cleaner",0.9982,
+2-122820-B-36.wav,vacuum_cleaner,,0.14831,"Vacuum cleaner",0.9456,false,"Vacuum cleaner",0.9456,
+2-141681-A-36.wav,vacuum_cleaner,,0.08319,"Vacuum cleaner",0.9619,false,"Vacuum cleaner",0.9619,
+2-141681-B-36.wav,vacuum_cleaner,,0.14724,"Vehicle",0.9106,false,"Vehicle",0.9106,
+2-141682-A-36.wav,vacuum_cleaner,,0.20190,"Vehicle",0.9044,false,"Vehicle",0.9044,
+2-141682-B-36.wav,vacuum_cleaner,,0.26294,"Vehicle",0.9034,false,"Vehicle",0.9034,
+1-101296-A-19.wav,thunderstorm,,0.01094,"Thunderstorm",0.7344,false,"Thunderstorm",0.7344,
+1-101296-B-19.wav,thunderstorm,,0.01686,"Thunderstorm",0.8773,false,"Thunderstorm",0.8773,
+1-115521-A-19.wav,thunderstorm,,0.06396,"Thunderstorm",0.9290,false,"Thunderstorm",0.9290,
+1-23222-A-19.wav,thunderstorm,,0.12014,"Fireworks",0.9153,false,"Fireworks",0.9153,
+1-23222-B-19.wav,thunderstorm,,0.16496,"Thunderstorm",0.9395,false,"Thunderstorm",0.9395,
+1-24524-A-19.wav,thunderstorm,,0.03625,"Thunderstorm",0.9746,false,"Thunderstorm",0.9746,
+1-24524-B-19.wav,thunderstorm,,0.10511,"Fireworks",0.9758,false,"Fireworks",0.9758,
+1-24524-C-19.wav,thunderstorm,,0.09116,"Fireworks",0.6740,false,"Fireworks",0.6740,
+2-104105-A-19.wav,thunderstorm,,0.11270,"Thunderstorm",0.9991,false,"Thunderstorm",0.9991,
+2-104105-B-19.wav,thunderstorm,,0.12146,"Thunderstorm",0.9990,false,"Thunderstorm",0.9990,
+2-39441-A-19.wav,thunderstorm,,0.02903,"Thunderstorm",0.9760,false,"Thunderstorm",0.9760,
+2-39443-A-19.wav,thunderstorm,,0.02399,"Thunderstorm",0.9676,false,"Thunderstorm",0.9676,
+2-39443-B-19.wav,thunderstorm,,0.18108,"Thunderstorm",0.9604,false,"Thunderstorm",0.9604,
+2-39945-A-19.wav,thunderstorm,,0.07755,"Thunderstorm",0.9460,false,"Thunderstorm",0.9460,
+2-39945-B-19.wav,thunderstorm,,0.07567,"Thunderstorm",0.9794,false,"Thunderstorm",0.9794,
+2-39945-C-19.wav,thunderstorm,,0.13026,"Thunderstorm",0.9949,false,"Thunderstorm",0.9949,
+1-101336-A-30.wav,door_wood_knock,human,0.10313,"Silence",1.0000,true,"Knock",0.6728,human
+1-103995-A-30.wav,door_wood_knock,human,0.04569,"Silence",1.0000,true,"Wood block",0.5110,
+1-103999-A-30.wav,door_wood_knock,human,0.02769,"Silence",1.0000,true,"Knock",0.9368,human
+1-26188-A-30.wav,door_wood_knock,human,0.15584,"Silence",1.0000,true,"Knock",0.9613,human
+1-52290-A-30.wav,door_wood_knock,human,0.01332,"Silence",1.0000,true,"Bouncing",0.5097,
+1-81001-A-30.wav,door_wood_knock,human,0.21566,"Speech",0.7422,false,"Speech",0.7422,human
+1-81001-B-30.wav,door_wood_knock,human,0.20901,"Silence",1.0000,true,"Hammer",0.8096,
+1-82817-A-30.wav,door_wood_knock,human,0.03743,"Silence",1.0000,true,"Knock",0.9949,human
+2-114254-A-30.wav,door_wood_knock,human,0.01623,"Silence",1.0000,true,"Knock",0.9053,human
+2-118624-A-30.wav,door_wood_knock,human,0.05637,"Silence",1.0000,true,"Knock",0.5617,human
+2-118625-A-30.wav,door_wood_knock,human,0.14045,"Silence",1.0000,true,"Hammer",0.4337,
+2-120218-A-30.wav,door_wood_knock,human,0.04327,"Silence",0.9983,true,"Knock",0.8974,human
+2-120218-B-30.wav,door_wood_knock,human,0.09024,"Knock",0.9910,false,"Knock",0.9910,human
+2-133889-A-30.wav,door_wood_knock,human,0.06782,"Silence",1.0000,true,"Knock",0.5457,human
+2-134915-A-30.wav,door_wood_knock,human,0.07378,"Silence",1.0000,true,"Knock",0.3253,human
+2-140841-A-30.wav,door_wood_knock,human,0.02793,"Silence",1.0000,true,"Knock",0.9824,human
+1-101404-A-34.wav,can_opening,,0.04525,"Silence",0.9991,true,"Cap gun",0.8945,
+1-41615-A-34.wav,can_opening,,0.01702,"Silence",1.0000,true,"Chewing, mastication",0.6620,
+1-43764-A-34.wav,can_opening,,0.00900,"Silence",1.0000,true,"Scissors",0.7000,
+1-58846-A-34.wav,can_opening,,0.07913,"Silence",1.0000,true,"Cap gun",0.9675,
+1-60676-A-34.wav,can_opening,,0.04125,"Silence",1.0000,true,"Cap gun",0.8470,
+1-68670-A-34.wav,can_opening,,0.09170,"Cap gun",0.9667,false,"Cap gun",0.9667,
+1-68734-A-34.wav,can_opening,,0.06503,"Cap gun",0.9278,false,"Cap gun",0.9278,
+1-69165-A-34.wav,can_opening,,0.04839,"Silence",1.0000,true,"Cap gun",0.9781,
+2-130245-A-34.wav,can_opening,,0.13018,"Silence",0.7090,true,"Scissors",0.3834,
+2-144031-A-34.wav,can_opening,,0.03919,"Silence",1.0000,true,"Cap gun",0.6078,
+2-81112-A-34.wav,can_opening,,0.01987,"Silence",1.0000,true,"Cap gun",0.2492,
+2-81190-A-34.wav,can_opening,,0.06186,"Silence",1.0000,true,"Cap gun",0.9568,
+2-83667-A-34.wav,can_opening,,0.07511,"Cough",0.4385,false,"Cough",0.4385,human
+2-83688-A-34.wav,can_opening,,0.02726,"Silence",0.9880,true,"Camera",0.5808,
+2-85471-A-34.wav,can_opening,,0.02182,"Silence",1.0000,true,"Computer keyboard",0.6243,
+2-87282-A-34.wav,can_opening,,0.03507,"Silence",0.8553,true,"Frog",0.3712,
+1-103298-A-9.wav,crow,,0.13562,"Crow",0.9890,false,"Crow",0.9890,
+1-39835-A-9.wav,crow,,0.22363,"Animal",1.0000,false,"Animal",1.0000,animal
+1-39835-B-9.wav,crow,,0.17674,"Animal",1.0000,false,"Animal",1.0000,animal
+1-56233-A-9.wav,crow,,0.06173,"Animal",0.9997,false,"Animal",0.9997,animal
+1-56234-A-9.wav,crow,,0.04025,"Silence",1.0000,true,"Crow",0.9994,
+1-75162-A-9.wav,crow,,0.05260,"Silence",1.0000,true,"Crow",0.9996,
+1-96950-A-9.wav,crow,,0.05106,"Silence",1.0000,true,"Crow",0.9998,
+1-96950-B-9.wav,crow,,0.10810,"Crow",0.9995,false,"Crow",0.9995,
+2-108763-A-9.wav,crow,,0.09363,"Crow",0.9394,false,"Crow",0.9394,
+2-108766-A-9.wav,crow,,0.14174,"Crow",0.9999,false,"Crow",0.9999,
+2-108767-A-9.wav,crow,,0.01973,"Animal",0.9945,false,"Animal",0.9945,animal
+2-108767-B-9.wav,crow,,0.02601,"Animal",0.9488,false,"Animal",0.9488,animal
+2-108767-C-9.wav,crow,,0.02407,"Crow",0.9895,false,"Crow",0.9895,
+2-109231-A-9.wav,crow,,0.14167,"Crow",0.9916,false,"Crow",0.9916,
+2-109231-B-9.wav,crow,,0.07884,"Crow",0.9952,false,"Crow",0.9952,
+2-109231-C-9.wav,crow,,0.04820,"Crow",0.9983,false,"Crow",0.9983,
+1-104089-A-22.wav,clapping,human,0.08476,"Clapping",0.9962,false,"Clapping",0.9962,human
+1-104089-B-22.wav,clapping,human,0.08500,"Clapping",0.8774,false,"Clapping",0.8774,human
+1-105224-A-22.wav,clapping,human,0.20118,"Applause",0.9620,false,"Applause",0.9620,human
+1-110537-A-22.wav,clapping,human,0.41999,"Applause",0.9933,false,"Applause",0.9933,human
+1-115920-A-22.wav,clapping,human,0.03084,"Clapping",0.9927,false,"Clapping",0.9927,human
+1-115920-B-22.wav,clapping,human,0.03659,"Clapping",0.8681,false,"Clapping",0.8681,human
+1-115921-A-22.wav,clapping,human,0.01943,"Clapping",0.9732,false,"Clapping",0.9732,human
+1-94036-A-22.wav,clapping,human,0.09378,"Clapping",0.8309,false,"Clapping",0.8309,human
+2-25292-A-22.wav,clapping,human,0.29978,"Applause",0.8580,false,"Applause",0.8580,human
+2-25293-A-22.wav,clapping,human,0.09206,"Silence",1.0000,true,"Music of Latin America",0.8339,
+2-57733-A-22.wav,clapping,human,0.12576,"Silence",1.0000,true,"Zipper (clothing)",0.9296,
+2-60900-A-22.wav,clapping,human,0.04199,"Applause",0.9189,false,"Applause",0.9189,human
+2-76408-A-22.wav,clapping,human,0.07395,"Tap",0.9745,false,"Tap",0.9745,
+2-76408-B-22.wav,clapping,human,0.11341,"Clapping",0.9670,false,"Clapping",0.9670,human
+2-76408-C-22.wav,clapping,human,0.11518,"Hands",0.9609,false,"Hands",0.9609,
+2-76408-D-22.wav,clapping,human,0.09788,"Clapping",0.9715,false,"Clapping",0.9715,human
+1-115545-A-48.wav,fireworks,,0.00822,"Silence",1.0000,true,"Wild animals",0.5412,
+1-115545-B-48.wav,fireworks,,0.02447,"Silence",1.0000,true,"Explosion",0.8831,
+1-115545-C-48.wav,fireworks,,0.02637,"Fireworks",0.9677,false,"Fireworks",0.9677,
+1-115546-A-48.wav,fireworks,,0.02754,"Fireworks",0.9856,false,"Fireworks",0.9856,
+1-160563-A-48.wav,fireworks,,0.02044,"Explosion",0.9828,false,"Explosion",0.9828,
+1-160563-B-48.wav,fireworks,,0.01970,"Fireworks",0.9973,false,"Fireworks",0.9973,
+1-25777-A-48.wav,fireworks,,0.01088,"Silence",1.0000,true,"Fireworks",0.9976,
+1-25781-A-48.wav,fireworks,,0.01746,"Fireworks",0.9879,false,"Fireworks",0.9879,
+2-117615-A-48.wav,fireworks,,0.05671,"Fireworks",0.9947,false,"Fireworks",0.9947,
+2-117615-B-48.wav,fireworks,,0.03239,"Fireworks",0.9782,false,"Fireworks",0.9782,
+2-117615-C-48.wav,fireworks,,0.05462,"Silence",0.8083,true,"Explosion",0.6715,
+2-117615-D-48.wav,fireworks,,0.08924,"Explosion",0.9454,false,"Explosion",0.9454,
+2-117615-E-48.wav,fireworks,,0.07272,"Fireworks",0.9708,false,"Fireworks",0.9708,
+2-117616-A-48.wav,fireworks,,0.25934,"Silence",1.0000,true,"Fireworks",0.9752,
+2-117617-A-48.wav,fireworks,,0.39727,"Fireworks",0.9768,false,"Fireworks",0.9768,
+2-165801-A-48.wav,fireworks,,0.01446,"Fireworks",0.9919,false,"Fireworks",0.9919,
+1-116765-A-41.wav,chainsaw,,0.17312,"Vehicle",0.7850,false,"Vehicle",0.7850,
+1-19898-A-41.wav,chainsaw,,0.06447,"Chainsaw",0.9988,false,"Chainsaw",0.9988,
+1-19898-B-41.wav,chainsaw,,0.12668,"Chainsaw",0.9812,false,"Chainsaw",0.9812,
+1-19898-C-41.wav,chainsaw,,0.11642,"Chainsaw",0.9980,false,"Chainsaw",0.9980,
+1-47250-A-41.wav,chainsaw,,0.15343,"Vehicle",0.9191,false,"Vehicle",0.9191,
+1-47250-B-41.wav,chainsaw,,0.14854,"Vehicle",0.9170,false,"Vehicle",0.9170,
+1-64398-A-41.wav,chainsaw,,0.13430,"Chainsaw",0.9967,false,"Chainsaw",0.9967,
+1-64398-B-41.wav,chainsaw,,0.27152,"Chainsaw",0.8837,false,"Chainsaw",0.8837,
+2-50667-A-41.wav,chainsaw,,0.19028,"Chainsaw",0.9636,false,"Chainsaw",0.9636,
+2-50667-B-41.wav,chainsaw,,0.11243,"Chainsaw",0.9987,false,"Chainsaw",0.9987,
+2-50668-A-41.wav,chainsaw,,0.11438,"Chainsaw",0.8977,false,"Chainsaw",0.8977,
+2-50668-B-41.wav,chainsaw,,0.18709,"Vehicle",0.6438,false,"Vehicle",0.6438,
+2-68391-A-41.wav,chainsaw,,0.02687,"Chainsaw",0.9812,false,"Chainsaw",0.9812,
+2-68391-B-41.wav,chainsaw,,0.08762,"Light engine (high frequency)",0.9985,false,"Light engine (high frequency)",0.9985,
+2-77945-A-41.wav,chainsaw,,0.15694,"Light engine (high frequency)",0.8919,false,"Light engine (high frequency)",0.8919,
+2-77945-B-41.wav,chainsaw,,0.22337,"Light engine (high frequency)",0.9582,false,"Light engine (high frequency)",0.9582,
+1-11687-A-47.wav,airplane,,0.21253,"Vehicle",0.9769,false,"Vehicle",0.9769,
+1-24796-A-47.wav,airplane,,0.26827,"Vehicle",0.9524,false,"Vehicle",0.9524,
+1-36929-A-47.wav,airplane,,0.28509,"Vehicle",0.8303,false,"Vehicle",0.8303,
+1-43807-A-47.wav,airplane,,0.18685,"Vehicle",0.8958,false,"Vehicle",0.8958,
+1-43807-B-47.wav,airplane,,0.07486,"Vehicle",0.8479,false,"Vehicle",0.8479,
+1-43807-C-47.wav,airplane,,0.05020,"Vehicle",0.8270,false,"Vehicle",0.8270,
+1-43807-D-47.wav,airplane,,0.19203,"Vehicle",0.7604,false,"Vehicle",0.7604,
+1-53467-A-47.wav,airplane,,0.14894,"Vehicle",0.9134,false,"Vehicle",0.9134,
+2-105270-A-47.wav,airplane,,0.01772,"Vehicle",0.5639,false,"Vehicle",0.5639,
+2-106849-A-47.wav,airplane,,0.22222,"Speech",0.4931,false,"Speech",0.4931,human
+2-160888-A-47.wav,airplane,,0.30967,"Vehicle",0.9530,false,"Vehicle",0.9530,
+2-74361-A-47.wav,airplane,,0.07497,"Music",0.8105,false,"Music",0.8105,
+2-78781-A-47.wav,airplane,,0.06626,"Buzz",0.6611,false,"Buzz",0.6611,
+2-78799-A-47.wav,airplane,,0.13342,"Vehicle",0.9814,false,"Vehicle",0.9814,
+2-96654-A-47.wav,airplane,,0.02662,"Vehicle",0.6630,false,"Vehicle",0.6630,
+2-98866-A-47.wav,airplane,,0.15692,"Vehicle",0.9797,false,"Vehicle",0.9797,
+1-118206-A-31.wav,mouse_click,,0.00389,"Silence",1.0000,true,"Basketball bounce",0.4604,
+1-18655-A-31.wav,mouse_click,,0.00678,"Silence",1.0000,true,"Tick",0.4247,
+1-45645-A-31.wav,mouse_click,,0.01413,"Cap gun",0.5575,false,"Cap gun",0.5575,
+1-81851-A-31.wav,mouse_click,,0.01072,"Cough",0.5335,false,"Cough",0.5335,human
+1-85123-A-31.wav,mouse_click,,0.04953,"Typing",0.6233,false,"Typing",0.6233,
+1-95563-A-31.wav,mouse_click,,0.02513,"Typing",0.5471,false,"Typing",0.5471,
+1-97793-A-31.wav,mouse_click,,0.00932,"Silence",1.0000,true,"Mouse",0.3296,
+1-99958-A-31.wav,mouse_click,,0.00290,"Silence",1.0000,true,"Animal",0.2126,animal
+2-119139-A-31.wav,mouse_click,,0.02356,"Silence",1.0000,true,"Typing",0.6543,
+2-138257-A-31.wav,mouse_click,,0.00355,"Silence",1.0000,true,"Typing",0.9229,
+2-146877-A-31.wav,mouse_click,,0.00621,"Typing",0.9022,false,"Typing",0.9022,
+2-146877-B-31.wav,mouse_click,,0.00679,"Typing",0.7830,false,"Typing",0.7830,
+2-152895-A-31.wav,mouse_click,,0.02510,"Silence",1.0000,true,"Chop",0.4480,
+2-152964-A-31.wav,mouse_click,,0.00968,"Silence",1.0000,true,"Gears",0.4426,
+2-153388-A-31.wav,mouse_click,,0.03316,"Silence",1.0000,true,"Camera",0.7214,
+2-154688-A-31.wav,mouse_click,,0.00494,"Silence",1.0000,true,"Typing",0.8806,
+1-118559-A-17.wav,pouring_water,,0.00691,"Silence",1.0000,true,"Water tap, faucet",0.7999,
+1-50625-A-17.wav,pouring_water,,0.00735,"Silence",0.9958,true,"Drip",0.8700,
+1-50688-A-17.wav,pouring_water,,0.00581,"Silence",0.8915,true,"Drip",0.8307,
+1-51433-A-17.wav,pouring_water,,0.01013,"Silence",0.9986,true,"Water",0.7069,
+1-51436-A-17.wav,pouring_water,,0.01224,"Music",0.9244,false,"Music",0.9244,
+1-61221-A-17.wav,pouring_water,,0.06324,"Silence",1.0000,true,"Liquid",0.6469,
+1-67152-A-17.wav,pouring_water,,0.00846,"Silence",1.0000,true,"Drip",0.6506,
+1-79220-A-17.wav,pouring_water,,0.16845,"Silence",1.0000,true,"Liquid",0.6641,
+2-102414-A-17.wav,pouring_water,,0.05525,"Silence",1.0000,true,"Gurgling",0.8500,
+2-102414-B-17.wav,pouring_water,,0.00816,"Silence",1.0000,true,"Drip",0.7497,
+2-102414-C-17.wav,pouring_water,,0.01049,"Silence",1.0000,true,"Crunch",0.8443,
+2-102414-D-17.wav,pouring_water,,0.00611,"Silence",1.0000,true,"Water",0.6893,
+2-102414-E-17.wav,pouring_water,,0.03390,"Silence",1.0000,true,"Water",0.6899,
+2-102414-F-17.wav,pouring_water,,0.00854,"Silence",1.0000,true,"Water",0.6415,
+2-102414-G-17.wav,pouring_water,,0.02430,"Silence",1.0000,true,"Water",0.7912,
+2-126433-A-17.wav,pouring_water,,0.09904,"Drip",0.8702,false,"Drip",0.8702,
+1-119125-A-45.wav,train,,0.15568,"Vehicle",0.7244,false,"Vehicle",0.7244,
+1-54065-A-45.wav,train,,0.13697,"Vehicle",0.9341,false,"Vehicle",0.9341,
+1-54065-B-45.wav,train,,0.13524,"Vehicle",0.9573,false,"Vehicle",0.9573,
+1-62509-A-45.wav,train,,0.10332,"Vehicle",0.9919,false,"Vehicle",0.9919,
+1-64473-A-45.wav,train,,0.45641,"Vehicle",0.9661,false,"Vehicle",0.9661,
+1-70300-A-45.wav,train,,0.16033,"Vehicle",0.9740,false,"Vehicle",0.9740,
+1-88409-A-45.wav,train,,0.06683,"Speech",0.5824,false,"Speech",0.5824,human
+1-88409-B-45.wav,train,,0.14116,"Vehicle",0.9902,false,"Vehicle",0.9902,
+2-122066-A-45.wav,train,,0.26768,"Vehicle",0.9962,false,"Vehicle",0.9962,
+2-122066-B-45.wav,train,,0.12910,"Vehicle",0.9960,false,"Vehicle",0.9960,
+2-122067-A-45.wav,train,,0.17428,"Vehicle",0.9959,false,"Vehicle",0.9959,
+2-122067-B-45.wav,train,,0.16044,"Vehicle",0.9960,false,"Vehicle",0.9960,
+2-135649-A-45.wav,train,,0.06571,"Vehicle",0.4712,false,"Vehicle",0.4712,
+2-135649-B-45.wav,train,,0.25471,"Vehicle",0.9808,false,"Vehicle",0.9808,
+2-135649-C-45.wav,train,,0.21342,"Vehicle",0.9479,false,"Vehicle",0.9479,
+2-262579-A-45.wav,train,,0.10188,"Rail transport",0.9698,false,"Rail transport",0.9698,
+1-121951-A-8.wav,sheep,,0.01101,"Silence",1.0000,true,"Animal",0.9944,animal
+1-196660-A-8.wav,sheep,,0.04516,"Animal",0.9999,false,"Animal",0.9999,animal
+1-196660-B-8.wav,sheep,,0.04057,"Animal",1.0000,false,"Animal",1.0000,animal
+1-49409-A-8.wav,sheep,,0.05786,"Animal",0.9999,false,"Animal",0.9999,animal
+1-49409-B-8.wav,sheep,,0.02559,"Animal",0.9997,false,"Animal",0.9997,animal
+1-57795-A-8.wav,sheep,,0.06956,"Livestock, farm animals, working animals",0.9632,false,"Livestock, farm animals, working animals",0.9632,
+1-75190-A-8.wav,sheep,,0.09934,"Animal",0.9990,false,"Animal",0.9990,animal
+1-88574-A-8.wav,sheep,,0.08814,"Animal",0.9053,false,"Animal",0.9053,animal
+2-110614-A-8.wav,sheep,,0.14200,"Animal",0.9998,false,"Animal",0.9998,animal
+2-110614-B-8.wav,sheep,,0.16474,"Animal",0.9997,false,"Animal",0.9997,animal
+2-119161-A-8.wav,sheep,,0.10412,"Animal",0.9999,false,"Animal",0.9999,animal
+2-119161-B-8.wav,sheep,,0.08484,"Animal",1.0000,false,"Animal",1.0000,animal
+2-119161-C-8.wav,sheep,,0.08643,"Silence",1.0000,true,"Animal",0.9975,animal
+2-182508-A-8.wav,sheep,,0.02824,"Crow",0.9867,false,"Crow",0.9867,
+2-182508-B-8.wav,sheep,,0.04059,"Crow",0.9559,false,"Crow",0.9559,
+2-196688-A-8.wav,sheep,,0.02921,"Speech",0.7668,false,"Speech",0.7668,human
+1-12653-A-15.wav,water_drops,,0.03138,"Drip",0.6711,false,"Drip",0.6711,
+1-12654-A-15.wav,water_drops,,0.01022,"Silence",0.9989,true,"Telephone",0.6742,
+1-12654-B-15.wav,water_drops,,0.00790,"Silence",0.9364,true,"Drip",0.2773,
+1-16746-A-15.wav,water_drops,,0.00630,"Silence",1.0000,true,"Drip",0.4726,
+1-23094-A-15.wav,water_drops,,0.01223,"Bell",0.5193,false,"Bell",0.5193,notification
+1-23094-B-15.wav,water_drops,,0.00880,"Chink, clink",0.5667,false,"Chink, clink",0.5667,
+1-50623-A-15.wav,water_drops,,0.00600,"Silence",1.0000,true,"Drip",0.3762,
+1-90797-A-15.wav,water_drops,,0.02503,"Silence",1.0000,true,"Plop",0.9558,
+2-124564-A-15.wav,water_drops,,0.02611,"Music",0.4349,false,"Music",0.4349,
+2-139748-A-15.wav,water_drops,,0.00945,"Music",0.4902,false,"Music",0.4902,
+2-139748-B-15.wav,water_drops,,0.00912,"Music",0.6365,false,"Music",0.6365,
+2-139749-A-15.wav,water_drops,,0.00450,"Silence",1.0000,true,"Tick",0.2386,
+2-64962-A-15.wav,water_drops,,0.01262,"Music",0.7700,false,"Music",0.7700,
+2-64963-A-15.wav,water_drops,,0.01423,"Clock",0.6091,false,"Clock",0.6091,
+2-68595-A-15.wav,water_drops,,0.01263,"Tick",0.4679,false,"Tick",0.4679,
+2-68595-B-15.wav,water_drops,,0.00609,"Silence",1.0000,true,"Chewing, mastication",0.7457,
+1-13571-A-46.wav,church_bells,notification,0.16275,"Bell",1.0000,false,"Bell",1.0000,notification
+1-13572-A-46.wav,church_bells,notification,0.12599,"Bell",0.9998,false,"Bell",0.9998,notification
+1-21421-A-46.wav,church_bells,notification,0.19180,"Bell",1.0000,false,"Bell",1.0000,notification
+1-22804-A-46.wav,church_bells,notification,0.22022,"Bell",1.0000,false,"Bell",1.0000,notification
+1-40154-A-46.wav,church_bells,notification,0.13914,"Bell",1.0000,false,"Bell",1.0000,notification
+1-48298-A-46.wav,church_bells,notification,0.10193,"Bell",0.9936,false,"Bell",0.9936,notification
+1-54747-A-46.wav,church_bells,notification,0.15243,"Bell",0.9987,false,"Bell",0.9987,notification
+1-56907-A-46.wav,church_bells,notification,0.05398,"Bell",0.9994,false,"Bell",0.9994,notification
+2-56926-A-46.wav,church_bells,notification,0.10501,"Bell",0.9999,false,"Bell",0.9999,notification
+2-57191-A-46.wav,church_bells,notification,0.30608,"Bell",1.0000,false,"Bell",1.0000,notification
+2-59565-A-46.wav,church_bells,notification,0.07686,"Bell",1.0000,false,"Bell",1.0000,notification
+2-59566-A-46.wav,church_bells,notification,0.05913,"Bell",0.9770,false,"Bell",0.9770,notification
+2-61618-A-46.wav,church_bells,notification,0.12857,"Bell",1.0000,false,"Bell",1.0000,notification
+2-77346-A-46.wav,church_bells,notification,0.03741,"Bell",0.9999,false,"Bell",0.9999,notification
+2-77347-A-46.wav,church_bells,notification,0.08821,"Bell",0.9998,false,"Bell",0.9998,notification
+2-78381-A-46.wav,church_bells,notification,0.17030,"Bell",0.9991,false,"Bell",0.9991,notification
+1-13613-A-37.wav,clock_alarm,notification,0.12546,"Alarm clock",0.7533,false,"Alarm clock",0.7533,notification
+1-14262-A-37.wav,clock_alarm,notification,0.05889,"Alarm clock",0.9560,false,"Alarm clock",0.9560,notification
+1-34853-A-37.wav,clock_alarm,notification,0.10969,"Alarm clock",0.9818,false,"Alarm clock",0.9818,notification
+1-67033-A-37.wav,clock_alarm,notification,0.06581,"Beep, bleep",0.7920,false,"Beep, bleep",0.7920,notification
+1-72195-A-37.wav,clock_alarm,notification,0.17483,"Silence",1.0000,true,"Alarm clock",0.9579,notification
+1-72195-B-37.wav,clock_alarm,notification,0.32981,"Alarm clock",0.9132,false,"Alarm clock",0.9132,notification
+1-74517-A-37.wav,clock_alarm,notification,0.17032,"Alarm clock",0.9942,false,"Alarm clock",0.9942,notification
+1-96890-A-37.wav,clock_alarm,notification,0.03360,"Silence",1.0000,true,"Beep, bleep",0.8594,notification
+2-102435-A-37.wav,clock_alarm,notification,0.10026,"Silence",1.0000,true,"Gears",0.9625,
+2-104475-A-37.wav,clock_alarm,notification,0.03030,"Beep, bleep",0.9308,false,"Beep, bleep",0.9308,notification
+2-104476-A-37.wav,clock_alarm,notification,0.09474,"Ringtone",0.9976,false,"Ringtone",0.9976,notification
+2-117116-A-37.wav,clock_alarm,notification,0.07428,"Alarm clock",0.8104,false,"Alarm clock",0.8104,notification
+2-78562-A-37.wav,clock_alarm,notification,0.31271,"Alarm clock",0.9578,false,"Alarm clock",0.9578,notification
+2-78562-B-37.wav,clock_alarm,notification,0.30165,"Alarm clock",0.9320,false,"Alarm clock",0.9320,notification
+2-89516-A-37.wav,clock_alarm,notification,0.03736,"Alarm clock",0.9198,false,"Alarm clock",0.9198,notification
+2-96063-A-37.wav,clock_alarm,notification,0.02376,"Alarm clock",0.9968,false,"Alarm clock",0.9968,notification
+1-137-A-32.wav,keyboard_typing,,0.01115,"Typing",0.9998,false,"Typing",0.9998,
+1-53501-A-32.wav,keyboard_typing,,0.00492,"Silence",1.0000,true,"Typing",0.9973,
+1-61212-A-32.wav,keyboard_typing,,0.01791,"Typing",0.9973,false,"Typing",0.9973,
+1-62594-A-32.wav,keyboard_typing,,0.08191,"Typing",0.9904,false,"Typing",0.9904,
+1-79711-A-32.wav,keyboard_typing,,0.02996,"Typing",0.9997,false,"Typing",0.9997,
+1-84393-A-32.wav,keyboard_typing,,0.10712,"Typing",0.9939,false,"Typing",0.9939,
+1-94231-A-32.wav,keyboard_typing,,0.00320,"Silence",1.0000,true,"Typing",0.9792,
+1-94231-B-32.wav,keyboard_typing,,0.00490,"Silence",0.9994,true,"Typing",0.9752,
+2-104168-A-32.wav,keyboard_typing,,0.01741,"Typing",0.9997,false,"Typing",0.9997,
+2-109316-A-32.wav,keyboard_typing,,0.01917,"Typing",0.9976,false,"Typing",0.9976,
+2-118459-A-32.wav,keyboard_typing,,0.04851,"Typing",0.9993,false,"Typing",0.9993,
+2-118459-B-32.wav,keyboard_typing,,0.03756,"Typing",0.9998,false,"Typing",0.9998,
+2-118817-A-32.wav,keyboard_typing,,0.01532,"Typing",0.9511,false,"Typing",0.9511,
+2-120333-A-32.wav,keyboard_typing,,0.10564,"Typing",0.9969,false,"Typing",0.9969,
+2-99795-A-32.wav,keyboard_typing,,0.02896,"Typing",0.9909,false,"Typing",0.9909,
+2-99796-A-32.wav,keyboard_typing,,0.00938,"Typing",0.9953,false,"Typing",0.9953,
+1-137296-A-16.wav,wind,,0.15913,"Thunderstorm",0.9080,false,"Thunderstorm",0.9080,
+1-29532-A-16.wav,wind,,0.05830,"Vehicle",0.8864,false,"Vehicle",0.8864,
+1-47709-A-16.wav,wind,,0.56971,"Wind",0.7769,false,"Wind",0.7769,
+1-47714-A-16.wav,wind,,0.38767,"Wind",0.6135,false,"Wind",0.6135,
+1-51035-A-16.wav,wind,,0.02318,"Ocean",0.8318,false,"Ocean",0.8318,
+1-51036-A-16.wav,wind,,0.03322,"Ocean",0.8530,false,"Ocean",0.8530,
+1-51037-A-16.wav,wind,,0.10279,"Ocean",0.9900,false,"Ocean",0.9900,
+1-69760-A-16.wav,wind,,0.28060,"Thunderstorm",0.8883,false,"Thunderstorm",0.8883,
+2-104952-A-16.wav,wind,,0.02427,"White noise",0.7792,true,"Mechanical fan",0.6768,
+2-104952-B-16.wav,wind,,0.04111,"Vehicle",0.5331,false,"Vehicle",0.5331,
+2-109371-A-16.wav,wind,,0.15052,"Vehicle",0.8361,false,"Vehicle",0.8361,
+2-109371-B-16.wav,wind,,0.25981,"Vehicle",0.8370,false,"Vehicle",0.8370,
+2-109371-C-16.wav,wind,,0.11789,"Vehicle",0.8008,false,"Vehicle",0.8008,
+2-109371-D-16.wav,wind,,0.12132,"Vehicle",0.7243,false,"Vehicle",0.7243,
+2-109374-A-16.wav,wind,,0.06432,"Vehicle",0.5441,false,"Vehicle",0.5441,
+2-205966-A-16.wav,wind,,0.24452,"Vehicle",0.5386,false,"Vehicle",0.5386,
+1-155858-A-25.wav,footsteps,,0.01905,"Fireworks",0.9767,false,"Fireworks",0.9767,
+1-155858-B-25.wav,footsteps,,0.01170,"Fireworks",0.5847,false,"Fireworks",0.5847,
+1-155858-C-25.wav,footsteps,,0.01389,"Walk, footsteps",0.7268,false,"Walk, footsteps",0.7268,
+1-155858-D-25.wav,footsteps,,0.01874,"Walk, footsteps",0.8694,false,"Walk, footsteps",0.8694,
+1-155858-E-25.wav,footsteps,,0.04687,"Fireworks",0.9104,false,"Fireworks",0.9104,
+1-155858-F-25.wav,footsteps,,0.00935,"Fireworks",0.9906,false,"Fireworks",0.9906,
+1-223162-A-25.wav,footsteps,,0.02817,"Silence",1.0000,true,"Knock",0.6992,human
+1-51147-A-25.wav,footsteps,,0.02251,"Silence",1.0000,true,"Typewriter",0.9949,
+2-209471-A-25.wav,footsteps,,0.04890,"Inside, small room",0.4665,true,"Door",0.4309,
+2-209472-A-25.wav,footsteps,,0.07332,"Hammer",0.5672,false,"Hammer",0.5672,
+2-209473-A-25.wav,footsteps,,0.05019,"Inside, small room",0.6080,true,"Fireworks",0.5743,
+2-209474-A-25.wav,footsteps,,0.07415,"Sliding door",0.6340,false,"Sliding door",0.6340,
+2-209475-A-25.wav,footsteps,,0.05283,"Inside, small room",0.5725,true,"Door",0.5264,
+2-209476-A-25.wav,footsteps,,0.05621,"Bouncing",0.5352,false,"Bouncing",0.5352,
+2-209477-A-25.wav,footsteps,,0.03653,"Inside, small room",0.7158,true,"Door",0.2464,
+2-209478-A-25.wav,footsteps,,0.05780,"Inside, small room",0.6198,true,"Drawer open or close",0.3837,
+1-15689-A-4.wav,frog,,0.08553,"Frog",1.0000,false,"Frog",1.0000,
+1-15689-B-4.wav,frog,,0.07599,"Frog",0.9998,false,"Frog",0.9998,
+1-17970-A-4.wav,frog,,0.14772,"Frog",0.9990,false,"Frog",0.9990,
+1-18755-A-4.wav,frog,,0.10809,"Frog",0.9926,false,"Frog",0.9926,
+1-18755-B-4.wav,frog,,0.08748,"Frog",0.8325,false,"Frog",0.8325,
+1-18757-A-4.wav,frog,,0.09236,"Pig",0.9702,false,"Pig",0.9702,
+1-31836-A-4.wav,frog,,0.04294,"Frog",0.9913,false,"Frog",0.9913,
+1-31836-B-4.wav,frog,,0.11341,"Frog",0.9993,false,"Frog",0.9993,
+2-32515-A-4.wav,frog,,0.20343,"Frog",1.0000,false,"Frog",1.0000,
+2-32515-B-4.wav,frog,,0.24543,"Frog",0.9998,false,"Frog",0.9998,
+2-32515-C-4.wav,frog,,0.23093,"Frog",1.0000,false,"Frog",1.0000,
+2-32515-D-4.wav,frog,,0.22423,"Frog",1.0000,false,"Frog",1.0000,
+2-32834-A-4.wav,frog,,0.23634,"Frog",1.0000,false,"Frog",1.0000,
+2-52085-A-4.wav,frog,,0.09301,"Frog",1.0000,false,"Frog",1.0000,
+2-52085-B-4.wav,frog,,0.09422,"Frog",1.0000,false,"Frog",1.0000,
+2-52789-A-4.wav,frog,,0.02901,"Animal",0.9879,false,"Animal",0.9879,animal
+1-16568-A-3.wav,cow,,0.24397,"Silence",1.0000,true,"Cattle, bovinae",0.9866,
+1-202111-A-3.wav,cow,,0.19069,"Roaring cats (lions, tigers)",0.9977,false,"Roaring cats (lions, tigers)",0.9977,
+1-58277-A-3.wav,cow,,0.19622,"Silence",1.0000,true,"Speech",0.9594,human
+1-69422-A-3.wav,cow,,0.11172,"Speech",0.6886,false,"Speech",0.6886,human
+1-69641-A-3.wav,cow,,0.09789,"Cattle, bovinae",0.8451,false,"Cattle, bovinae",0.8451,
+1-77160-A-3.wav,cow,,0.27743,"Cattle, bovinae",0.9997,false,"Cattle, bovinae",0.9997,
+1-77241-A-3.wav,cow,,0.41117,"Silence",1.0000,true,"Livestock, farm animals, working animals",0.8883,
+1-81269-A-3.wav,cow,,0.08440,"Cattle, bovinae",0.8681,false,"Cattle, bovinae",0.8681,
+2-103423-A-3.wav,cow,,0.22543,"Silence",1.0000,true,"Cattle, bovinae",0.9811,
+2-103424-A-3.wav,cow,,0.23712,"Silence",1.0000,true,"Cattle, bovinae",0.9851,
+2-103426-A-3.wav,cow,,0.37927,"Silence",1.0000,true,"Cattle, bovinae",0.9751,
+2-103427-A-3.wav,cow,,0.24792,"Silence",1.0000,true,"Animal",0.9999,animal
+2-103428-A-3.wav,cow,,0.26451,"Silence",1.0000,true,"Cattle, bovinae",0.6515,
+2-104877-A-3.wav,cow,,0.07009,"Cattle, bovinae",0.7985,false,"Cattle, bovinae",0.7985,
+2-117795-A-3.wav,cow,,0.07259,"Cattle, bovinae",0.9976,false,"Cattle, bovinae",0.9976,
+2-117795-B-3.wav,cow,,0.07194,"Cattle, bovinae",0.9980,false,"Cattle, bovinae",0.9980,
+1-17092-A-27.wav,brushing_teeth,,0.00918,"Pant",0.8904,false,"Pant",0.8904,
+1-17092-B-27.wav,brushing_teeth,,0.00506,"Silence",1.0000,true,"Pant",0.7284,
+1-45641-A-27.wav,brushing_teeth,,0.08455,"Toothbrush",0.9841,false,"Toothbrush",0.9841,
+1-58923-A-27.wav,brushing_teeth,,0.09898,"Pant",0.8812,false,"Pant",0.8812,
+1-58923-B-27.wav,brushing_teeth,,0.07464,"Toothbrush",0.9830,false,"Toothbrush",0.9830,
+1-61534-A-27.wav,brushing_teeth,,0.04515,"Scratch",0.4634,false,"Scratch",0.4634,
+1-67432-A-27.wav,brushing_teeth,,0.06811,"Rub",0.8920,false,"Rub",0.8920,
+1-68628-A-27.wav,brushing_teeth,,0.03831,"Silence",1.0000,true,"Breathing",0.8810,
+2-73544-A-27.wav,brushing_teeth,,0.03279,"Scratch",0.5338,false,"Scratch",0.5338,
+2-82071-A-27.wav,brushing_teeth,,0.01707,"Pant",0.8973,false,"Pant",0.8973,
+2-83536-A-27.wav,brushing_teeth,,0.09183,"Toothbrush",0.8112,false,"Toothbrush",0.8112,
+2-85434-A-27.wav,brushing_teeth,,0.04663,"Filing (rasp)",0.9878,false,"Filing (rasp)",0.9878,
+2-86160-A-27.wav,brushing_teeth,,0.01355,"Toothbrush",0.9422,false,"Toothbrush",0.9422,
+2-92627-A-27.wav,brushing_teeth,,0.01834,"Scratch",0.9156,false,"Scratch",0.9156,
+2-94230-A-27.wav,brushing_teeth,,0.00481,"Toothbrush",0.9344,false,"Toothbrush",0.9344,
+2-96904-A-27.wav,brushing_teeth,,0.00570,"Toothbrush",0.9505,false,"Toothbrush",0.9505,
+1-17124-A-43.wav,car_horn,,0.04668,"Silence",1.0000,true,"Vehicle horn, car horn, honking",0.9433,
+1-19026-A-43.wav,car_horn,,0.10712,"Silence",1.0000,true,"Vehicle horn, car horn, honking",0.9974,
+1-24074-A-43.wav,car_horn,,0.11447,"Vehicle horn, car horn, honking",0.8935,false,"Vehicle horn, car horn, honking",0.8935,
+1-24076-A-43.wav,car_horn,,0.16174,"Vehicle",0.7962,false,"Vehicle",0.7962,
+1-254507-A-43.wav,car_horn,,0.21846,"Vehicle",0.8846,false,"Vehicle",0.8846,
+1-26176-A-43.wav,car_horn,,0.07420,"Silence",1.0000,true,"Speech",0.6245,human
+1-26177-A-43.wav,car_horn,,0.11181,"Silence",1.0000,true,"Speech",0.1985,human
+1-28808-A-43.wav,car_horn,,0.17728,"Vehicle",0.7889,false,"Vehicle",0.7889,
+2-100648-A-43.wav,car_horn,,0.26628,"Vehicle",0.7715,false,"Vehicle",0.7715,
+2-125520-A-43.wav,car_horn,,0.04419,"Vehicle horn, car horn, honking",0.9984,false,"Vehicle horn, car horn, honking",0.9984,
+2-128465-A-43.wav,car_horn,,0.08626,"Vehicle",0.7597,false,"Vehicle",0.7597,
+2-128465-B-43.wav,car_horn,,0.12770,"Vehicle",0.7641,false,"Vehicle",0.7641,
+2-138465-A-43.wav,car_horn,,0.08768,"Vehicle",0.6748,false,"Vehicle",0.6748,
+2-144137-A-43.wav,car_horn,,0.22201,"Silence",1.0000,true,"Vehicle horn, car horn, honking",0.9982,
+2-42101-A-43.wav,car_horn,,0.15320,"Vehicle",0.9591,false,"Vehicle",0.9591,
+2-54086-A-43.wav,car_horn,,0.11749,"Silence",1.0000,true,"Vehicle horn, car horn, honking",0.9833,
+1-17150-A-12.wav,crackling_fire,,0.02966,"Fire",0.5493,false,"Fire",0.5493,
+1-17565-A-12.wav,crackling_fire,,0.02808,"Crack",0.9332,false,"Crack",0.9332,
+1-17742-A-12.wav,crackling_fire,,0.00921,"Crackle",0.6277,false,"Crackle",0.6277,
+1-17808-A-12.wav,crackling_fire,,0.05226,"Fire",0.6982,false,"Fire",0.6982,
+1-17808-B-12.wav,crackling_fire,,0.03031,"Rodents, rats, mice",0.6658,false,"Rodents, rats, mice",0.6658,
+1-4211-A-12.wav,crackling_fire,,0.07508,"Cap gun",0.9232,false,"Cap gun",0.9232,
+1-46272-A-12.wav,crackling_fire,,0.07576,"Fire",0.5862,false,"Fire",0.5862,
+1-7057-A-12.wav,crackling_fire,,0.00753,"Crunch",0.7558,false,"Crunch",0.7558,
+2-18766-A-12.wav,crackling_fire,,0.01057,"Crack",0.8790,false,"Crack",0.8790,
+2-18766-B-12.wav,crackling_fire,,0.01651,"Rattle (instrument)",0.8583,false,"Rattle (instrument)",0.8583,
+2-28314-A-12.wav,crackling_fire,,0.01345,"Snake",0.4224,false,"Snake",0.4224,
+2-28314-B-12.wav,crackling_fire,,0.01830,"Patter",0.8169,false,"Patter",0.8169,
+2-30322-A-12.wav,crackling_fire,,0.01924,"Fire",0.4329,false,"Fire",0.4329,
+2-30322-B-12.wav,crackling_fire,,0.02763,"Whip",0.7093,false,"Whip",0.7093,
+2-61311-A-12.wav,crackling_fire,,0.03207,"Cap gun",0.9183,false,"Cap gun",0.9183,
+2-65747-A-12.wav,crackling_fire,,0.01926,"Bicycle",0.5109,false,"Bicycle",0.5109,
+1-172649-A-40.wav,helicopter,,0.17467,"Engine",0.5469,false,"Engine",0.5469,
+1-172649-B-40.wav,helicopter,,0.16898,"Vehicle",0.7325,false,"Vehicle",0.7325,
+1-172649-C-40.wav,helicopter,,0.14989,"Vehicle",0.5085,false,"Vehicle",0.5085,
+1-172649-D-40.wav,helicopter,,0.17209,"Jackhammer",0.8314,false,"Jackhammer",0.8314,
+1-172649-E-40.wav,helicopter,,0.17274,"Helicopter",0.9931,false,"Helicopter",0.9931,
+1-172649-F-40.wav,helicopter,,0.17356,"Vehicle",0.9799,false,"Vehicle",0.9799,
+1-181071-A-40.wav,helicopter,,0.10662,"Helicopter",0.9115,false,"Helicopter",0.9115,
+1-181071-B-40.wav,helicopter,,0.13114,"Helicopter",0.9831,false,"Helicopter",0.9831,
+2-188822-A-40.wav,helicopter,,0.11289,"Vehicle",0.9310,false,"Vehicle",0.9310,
+2-188822-B-40.wav,helicopter,,0.18993,"Vehicle",0.9385,false,"Vehicle",0.9385,
+2-188822-C-40.wav,helicopter,,0.18722,"Helicopter",0.8485,false,"Helicopter",0.8485,
+2-188822-D-40.wav,helicopter,,0.16857,"Vehicle",0.9961,false,"Vehicle",0.9961,
+2-37806-A-40.wav,helicopter,,0.20495,"Vehicle",0.9334,false,"Vehicle",0.9334,
+2-37806-B-40.wav,helicopter,,0.18769,"Vehicle",0.9783,false,"Vehicle",0.9783,
+2-37806-C-40.wav,helicopter,,0.21510,"Vehicle",0.9716,false,"Vehicle",0.9716,
+2-37806-D-40.wav,helicopter,,0.14746,"Vehicle",0.9544,false,"Vehicle",0.9544,
+1-17295-A-29.wav,drinking_sipping,,0.08066,"Silence",1.0000,true,"Stomach rumble",0.9752,
+1-32579-A-29.wav,drinking_sipping,,0.01111,"Silence",1.0000,true,"Speech",0.6564,human
+1-37226-A-29.wav,drinking_sipping,,0.02928,"Silence",1.0000,true,"Pig",0.7236,
+1-56270-A-29.wav,drinking_sipping,,0.03924,"Silence",1.0000,true,"Plop",0.8087,
+1-67230-A-29.wav,drinking_sipping,,0.01719,"Snoring",0.9604,false,"Snoring",0.9604,
+1-79146-A-29.wav,drinking_sipping,,0.02215,"Silence",1.0000,true,"Stomach rumble",0.8269,
+1-85909-A-29.wav,drinking_sipping,,0.02310,"Crunch",0.7816,false,"Crunch",0.7816,
+1-87565-A-29.wav,drinking_sipping,,0.09485,"Speech",0.9406,false,"Speech",0.9406,human
+2-102581-A-29.wav,drinking_sipping,,0.03790,"Silence",1.0000,true,"Cough",0.6783,human
+2-102581-B-29.wav,drinking_sipping,,0.03630,"Silence",1.0000,true,"Plop",0.9238,
+2-121978-A-29.wav,drinking_sipping,,0.09531,"Boat, Water vehicle",0.5400,false,"Boat, Water vehicle",0.5400,
+2-122763-A-29.wav,drinking_sipping,,0.05458,"Silence",1.0000,true,"Stomach rumble",0.8027,
+2-122763-B-29.wav,drinking_sipping,,0.02390,"Silence",1.0000,true,"Stomach rumble",0.9513,
+2-126756-A-29.wav,drinking_sipping,,0.09440,"Silence",1.0000,true,"Speech",0.6756,human
+2-92978-A-29.wav,drinking_sipping,,0.09851,"Silence",1.0000,true,"Speech",0.6434,human
+2-94807-A-29.wav,drinking_sipping,,0.07575,"Breathing",0.9780,false,"Breathing",0.9780,
+1-17367-A-10.wav,rain,,0.08635,"Water",0.9451,false,"Water",0.9451,
+1-21189-A-10.wav,rain,,0.08785,"Rain",0.9732,false,"Rain",0.9732,
+1-26222-A-10.wav,rain,,0.05508,"Water",0.9623,false,"Water",0.9623,
+1-29561-A-10.wav,rain,,0.07858,"Vehicle",0.6569,false,"Vehicle",0.6569,
+1-50060-A-10.wav,rain,,0.09489,"Water",0.9882,false,"Water",0.9882,
+1-54958-A-10.wav,rain,,0.15340,"Water",0.9862,false,"Water",0.9862,
+1-56311-A-10.wav,rain,,0.10178,"Rain",0.9044,false,"Rain",0.9044,
+1-63871-A-10.wav,rain,,0.08673,"Rain",0.8481,false,"Rain",0.8481,
+2-101676-A-10.wav,rain,,0.04382,"Water",0.8451,false,"Water",0.8451,
+2-117625-A-10.wav,rain,,0.09782,"Rain",0.9949,false,"Rain",0.9949,
+2-72970-A-10.wav,rain,,0.06781,"Gush",0.7029,false,"Gush",0.7029,
+2-73027-A-10.wav,rain,,0.09229,"Water",0.9877,false,"Water",0.9877,
+2-73260-A-10.wav,rain,,0.03625,"Wild animals",0.9843,false,"Wild animals",0.9843,
+2-81731-A-10.wav,rain,,0.02122,"Animal",0.9232,false,"Animal",0.9232,animal
+2-82367-A-10.wav,rain,,0.03164,"Rain",0.9505,false,"Rain",0.9505,
+2-87781-A-10.wav,rain,,0.10931,"Rain",0.9874,false,"Rain",0.9874,
+1-17585-A-7.wav,insects,,0.05553,"Insect",0.9999,false,"Insect",0.9999,
+1-19501-A-7.wav,insects,,0.05076,"Silence",1.0000,true,"Animal",0.9965,animal
+1-46938-A-7.wav,insects,,0.02203,"Insect",1.0000,false,"Insect",1.0000,
+1-46938-B-7.wav,insects,,0.03887,"Insect",1.0000,false,"Insect",1.0000,
+1-73585-A-7.wav,insects,,0.13657,"Insect",0.9999,false,"Insect",0.9999,
+1-75189-A-7.wav,insects,,0.07915,"Insect",0.9998,false,"Insect",0.9998,
+1-7973-A-7.wav,insects,,0.05357,"Insect",0.9999,false,"Insect",0.9999,
+1-80785-A-7.wav,insects,,0.26945,"Insect",0.9996,false,"Insect",0.9996,
+2-160128-A-7.wav,insects,,0.03320,"Cricket",0.5915,false,"Cricket",0.5915,
+2-81970-A-7.wav,insects,,0.02213,"Insect",0.9992,false,"Insect",0.9992,
+2-81970-B-7.wav,insects,,0.04381,"Insect",0.9994,false,"Insect",0.9994,
+2-81970-C-7.wav,insects,,0.00844,"Insect",0.9976,false,"Insect",0.9976,
+2-82077-A-7.wav,insects,,0.17689,"Music",0.9840,false,"Music",0.9840,
+2-99955-A-7.wav,insects,,0.01395,"Silence",0.9988,true,"Music",0.9592,
+2-99955-B-7.wav,insects,,0.02241,"Silence",1.0000,true,"Snoring",0.9505,
+2-99955-C-7.wav,insects,,0.01526,"Silence",1.0000,true,"Breathing",0.9993,
+1-1791-A-26.wav,laughing,human,0.02938,"Silence",1.0000,true,"Speech",0.6786,human
+1-30039-A-26.wav,laughing,human,0.15354,"Speech",0.9891,false,"Speech",0.9891,human
+1-30043-A-26.wav,laughing,human,0.10607,"Silence",1.0000,true,"Speech",0.9651,human
+1-33658-A-26.wav,laughing,human,0.05009,"Cough",0.8945,false,"Cough",0.8945,human
+1-36164-A-26.wav,laughing,human,0.01048,"Silence",1.0000,true,"Speech",0.7668,human
+1-36164-B-26.wav,laughing,human,0.04163,"Laughter",0.8654,false,"Laughter",0.8654,human
+1-72695-A-26.wav,laughing,human,0.03319,"Silence",0.9972,true,"Speech",0.9023,human
+1-73123-A-26.wav,laughing,human,0.07234,"Silence",0.7788,true,"Speech",0.6860,human
+2-109759-A-26.wav,laughing,human,0.09689,"Laughter",0.7639,false,"Laughter",0.7639,human
+2-109759-B-26.wav,laughing,human,0.07966,"Sneeze",0.8690,false,"Sneeze",0.8690,human
+2-60791-A-26.wav,laughing,human,0.10214,"Speech",0.9688,false,"Speech",0.9688,human
+2-60794-A-26.wav,laughing,human,0.28027,"Speech",0.9368,false,"Speech",0.9368,human
+2-60795-A-26.wav,laughing,human,0.12548,"Speech",0.9503,false,"Speech",0.9503,human
+2-62226-A-26.wav,laughing,human,0.04011,"Silence",1.0000,true,"Chicken, rooster",0.7631,
+2-79769-A-26.wav,laughing,human,0.15441,"Speech",0.6850,false,"Speech",0.6850,human
+2-79775-A-26.wav,laughing,human,0.10070,"Silence",1.0000,true,"Speech",0.6159,human
+1-18074-A-6.wav,hen,,0.05261,"Animal",0.9999,false,"Animal",0.9999,animal
+1-18074-B-6.wav,hen,,0.08755,"Animal",0.9999,false,"Animal",0.9999,animal
+1-31251-A-6.wav,hen,,0.09791,"Animal",0.9097,false,"Animal",0.9097,animal
+1-31251-B-6.wav,hen,,0.07920,"Animal",0.7055,false,"Animal",0.7055,animal
+1-5996-A-6.wav,hen,,0.21445,"Animal",0.9994,false,"Animal",0.9994,animal
+1-71030-A-6.wav,hen,,0.05798,"Animal",0.9999,false,"Animal",0.9999,animal
+1-72229-A-6.wav,hen,,0.10470,"Animal",0.9429,false,"Animal",0.9429,animal
+1-72229-B-6.wav,hen,,0.18313,"Animal",0.8553,false,"Animal",0.8553,animal
+2-120586-A-6.wav,hen,,0.11157,"Silence",1.0000,true,"Animal",0.9991,animal
+2-120587-A-6.wav,hen,,0.03631,"Silence",1.0000,true,"Animal",0.9977,animal
+2-127109-A-6.wav,hen,,0.07294,"Animal",0.9997,false,"Animal",0.9997,animal
+2-134049-A-6.wav,hen,,0.03658,"Silence",1.0000,true,"Animal",0.9970,animal
+2-157488-A-6.wav,hen,,0.03076,"Animal",1.0000,false,"Animal",1.0000,animal
+2-72268-A-6.wav,hen,,0.19442,"Animal",0.9769,false,"Animal",0.9769,animal
+2-75726-A-6.wav,hen,,0.13194,"Silence",1.0000,true,"Animal",0.9260,animal
+2-76868-A-6.wav,hen,,0.14662,"Animal",0.9908,false,"Animal",0.9908,animal
+1-18527-A-44.wav,engine,,0.07572,"Vehicle",0.8657,false,"Vehicle",0.8657,
+1-18527-B-44.wav,engine,,0.12311,"Vehicle",0.9101,false,"Vehicle",0.9101,
+1-22882-A-44.wav,engine,,0.09258,"Vehicle",0.5754,false,"Vehicle",0.5754,
+1-50454-A-44.wav,engine,,0.03810,"Silence",1.0000,true,"Vehicle",0.5164,
+1-50455-A-44.wav,engine,,0.05786,"Silence",1.0000,true,"Vehicle",0.6250,
+1-50661-A-44.wav,engine,,0.46145,"Engine",0.5723,false,"Engine",0.5723,
+1-61261-A-44.wav,engine,,0.08342,"Vehicle",0.7756,false,"Vehicle",0.7756,
+1-62565-A-44.wav,engine,,0.21599,"Vehicle",0.8119,false,"Vehicle",0.8119,
+2-106014-A-44.wav,engine,,0.06102,"Vehicle",0.9347,false,"Vehicle",0.9347,
+2-106015-A-44.wav,engine,,0.10392,"Vehicle",0.4618,false,"Vehicle",0.4618,
+2-106015-B-44.wav,engine,,0.10692,"Vehicle",0.6467,false,"Vehicle",0.6467,
+2-106486-A-44.wav,engine,,0.02512,"Engine",0.7905,false,"Engine",0.7905,
+2-106487-A-44.wav,engine,,0.11176,"Vehicle",0.8114,false,"Vehicle",0.8114,
+2-107228-A-44.wav,engine,,0.15850,"Motorcycle",0.8695,false,"Motorcycle",0.8695,
+2-107228-B-44.wav,engine,,0.06446,"Motorcycle",0.6321,false,"Motorcycle",0.6321,
+2-78651-A-44.wav,engine,,0.07231,"Music",0.4932,false,"Music",0.4932,
+1-18631-A-23.wav,breathing,,0.06040,"Gasp",0.8928,false,"Gasp",0.8928,
+1-30709-A-23.wav,breathing,,0.12040,"Breathing",0.9281,false,"Breathing",0.9281,
+1-30709-B-23.wav,breathing,,0.11991,"Snort",0.9543,false,"Snort",0.9543,
+1-30709-C-23.wav,breathing,,0.17773,"Gasp",0.7856,false,"Gasp",0.7856,
+1-36393-A-23.wav,breathing,,0.01133,"Silence",1.0000,true,"Speech",0.7842,human
+1-36397-A-23.wav,breathing,,0.00477,"Silence",1.0000,true,"Gasp",0.8411,
+1-36400-A-23.wav,breathing,,0.00805,"Silence",1.0000,true,"Gasp",0.8839,
+1-36402-A-23.wav,breathing,,0.00798,"Silence",1.0000,true,"Snort",0.8386,
+2-50774-A-23.wav,breathing,,0.03643,"Silence",1.0000,true,"Sigh",0.8654,
+2-54961-A-23.wav,breathing,,0.10019,"Silence",1.0000,true,"Snort",0.7414,
+2-54962-A-23.wav,breathing,,0.09745,"Silence",1.0000,true,"Animal",0.7943,animal
+2-66205-A-23.wav,breathing,,0.01720,"Silence",1.0000,true,"Gasp",0.7767,
+2-82455-A-23.wav,breathing,,0.06116,"Breathing",0.9045,false,"Breathing",0.9045,
+2-84965-A-23.wav,breathing,,0.01507,"Snort",0.8432,false,"Snort",0.8432,
+2-95567-A-23.wav,breathing,,0.01051,"Snort",0.7999,false,"Snort",0.7999,
+2-98392-A-23.wav,breathing,,0.02325,"Silence",1.0000,true,"Sneeze",0.8114,human
+1-187207-A-20.wav,crying_baby,human,0.15905,"Chicken, rooster",0.9373,false,"Chicken, rooster",0.9373,
+1-211527-A-20.wav,crying_baby,human,0.07504,"Crying, sobbing",0.9859,false,"Crying, sobbing",0.9859,human
+1-211527-B-20.wav,crying_baby,human,0.08501,"Laughter",0.9897,false,"Laughter",0.9897,human
+1-211527-C-20.wav,crying_baby,human,0.09100,"Crying, sobbing",0.9899,false,"Crying, sobbing",0.9899,human
+1-22694-A-20.wav,crying_baby,human,0.09241,"Crying, sobbing",0.9998,false,"Crying, sobbing",0.9998,human
+1-22694-B-20.wav,crying_baby,human,0.06327,"Crying, sobbing",0.9954,false,"Crying, sobbing",0.9954,human
+1-60997-A-20.wav,crying_baby,human,0.08108,"Crying, sobbing",0.9997,false,"Crying, sobbing",0.9997,human
+1-60997-B-20.wav,crying_baby,human,0.07237,"Crying, sobbing",0.9997,false,"Crying, sobbing",0.9997,human
+2-107351-A-20.wav,crying_baby,human,0.18551,"Crying, sobbing",0.9908,false,"Crying, sobbing",0.9908,human
+2-107351-B-20.wav,crying_baby,human,0.24825,"Crying, sobbing",0.9847,false,"Crying, sobbing",0.9847,human
+2-151079-A-20.wav,crying_baby,human,0.06323,"Silence",1.0000,true,"Crying, sobbing",0.9574,human
+2-50665-A-20.wav,crying_baby,human,0.08218,"Silence",1.0000,true,"Crying, sobbing",0.9083,human
+2-50666-A-20.wav,crying_baby,human,0.11375,"Crying, sobbing",0.9690,false,"Crying, sobbing",0.9690,human
+2-66637-A-20.wav,crying_baby,human,0.09790,"Laughter",0.9972,false,"Laughter",0.9972,human
+2-66637-B-20.wav,crying_baby,human,0.07365,"Crying, sobbing",0.9965,false,"Crying, sobbing",0.9965,human
+2-80482-A-20.wav,crying_baby,human,0.04580,"Crying, sobbing",0.9993,false,"Crying, sobbing",0.9993,human
+1-18810-A-49.wav,hand_saw,,0.08086,"Wood",0.9542,false,"Wood",0.9542,
+1-23706-A-49.wav,hand_saw,,0.00925,"Sawing",0.9582,false,"Sawing",0.9582,
+1-46353-A-49.wav,hand_saw,,0.03846,"Sawing",0.9841,false,"Sawing",0.9841,
+1-7974-A-49.wav,hand_saw,,0.10708,"Rub",0.9520,false,"Rub",0.9520,
+1-7974-B-49.wav,hand_saw,,0.03922,"Silence",1.0000,true,"Wood",0.9664,
+1-9886-A-49.wav,hand_saw,,0.09546,"Rub",0.8737,false,"Rub",0.8737,
+1-9887-A-49.wav,hand_saw,,0.09606,"Wood",0.7016,false,"Wood",0.7016,
+1-9887-B-49.wav,hand_saw,,0.02854,"Silence",1.0000,true,"Rub",0.9097,
+2-135860-A-49.wav,hand_saw,,0.07252,"Silence",1.0000,true,"Sawing",0.9065,
+2-184077-A-49.wav,hand_saw,,0.01711,"Filing (rasp)",0.9490,false,"Filing (rasp)",0.9490,
+2-51630-A-49.wav,hand_saw,,0.07723,"Sawing",0.9835,false,"Sawing",0.9835,
+2-51630-B-49.wav,hand_saw,,0.10559,"Sawing",0.9750,false,"Sawing",0.9750,
+2-59321-A-49.wav,hand_saw,,0.18516,"Rub",0.9662,false,"Rub",0.9662,
+2-60180-A-49.wav,hand_saw,,0.15112,"Wood",0.9560,false,"Wood",0.9560,
+2-60180-B-49.wav,hand_saw,,0.14326,"Sawing",0.9424,false,"Sawing",0.9424,
+2-84693-A-49.wav,hand_saw,,0.03542,"Rub",0.8995,false,"Rub",0.8995,
+1-19111-A-24.wav,coughing,human,0.04368,"Silence",1.0000,true,"Speech",0.5446,human
+1-19118-A-24.wav,coughing,human,0.00342,"Silence",1.0000,true,"Cough",0.6654,human
+1-30830-A-24.wav,coughing,human,0.05181,"Silence",1.0000,true,"Beatboxing",0.7220,
+1-52266-A-24.wav,coughing,human,0.02342,"Cough",0.9977,false,"Cough",0.9977,human
+1-52323-A-24.wav,coughing,human,0.02484,"Silence",1.0000,true,"Cough",0.9971,human
+1-53663-A-24.wav,coughing,human,0.02874,"Silence",1.0000,true,"Cough",0.9996,human
+1-58792-A-24.wav,coughing,human,0.32506,"Silence",1.0000,true,"Speech",0.5638,human
+1-63679-A-24.wav,coughing,human,0.06871,"Cough",0.9955,false,"Cough",0.9955,human
+2-108017-A-24.wav,coughing,human,0.19139,"Silence",1.0000,true,"Cough",0.9990,human
+2-123896-A-24.wav,coughing,human,0.06813,"Cough",0.9999,false,"Cough",0.9999,human
+2-85292-A-24.wav,coughing,human,0.07682,"Silence",1.0000,true,"Cough",0.9850,human
+2-87412-A-24.wav,coughing,human,0.18229,"Silence",1.0000,true,"Cough",0.9998,human
+2-87794-A-24.wav,coughing,human,0.14746,"Silence",1.0000,true,"Speech",0.5749,human
+2-87795-A-24.wav,coughing,human,0.19213,"Cough",0.8718,false,"Cough",0.8718,human
+2-87799-A-24.wav,coughing,human,0.22139,"Silence",1.0000,true,"Burping, eructation",0.9413,
+2-98676-A-24.wav,coughing,human,0.00632,"Silence",1.0000,true,"Speech",0.4892,human
+1-20133-A-39.wav,glass_breaking,impact,0.16248,"Silence",1.0000,true,"Coin (dropping)",0.8039,
+1-84536-A-39.wav,glass_breaking,impact,0.11492,"Silence",1.0000,true,"Glass",0.9251,impact
+1-84704-A-39.wav,glass_breaking,impact,0.06410,"Silence",1.0000,true,"Glass",0.9536,impact
+1-84705-A-39.wav,glass_breaking,impact,0.07075,"Silence",1.0000,true,"Breaking",0.8218,
+1-85168-A-39.wav,glass_breaking,impact,0.07414,"Silence",1.0000,true,"Glass",0.9709,impact
+1-85184-A-39.wav,glass_breaking,impact,0.07030,"Silence",1.0000,true,"Glass",0.7779,impact
+1-88807-A-39.wav,glass_breaking,impact,0.01468,"Silence",1.0000,true,"Coin (dropping)",0.7417,
+1-977-A-39.wav,glass_breaking,impact,0.02778,"Silence",1.0000,true,"Breaking",0.8978,
+2-106881-A-39.wav,glass_breaking,impact,0.04375,"Silence",1.0000,true,"Crack",0.9084,
+2-112213-A-39.wav,glass_breaking,impact,0.08812,"Glass",0.9374,false,"Glass",0.9374,impact
+2-112213-B-39.wav,glass_breaking,impact,0.08827,"Breaking",0.9237,false,"Breaking",0.9237,
+2-141563-A-39.wav,glass_breaking,impact,0.03787,"Silence",1.0000,true,"Shatter",0.7110,impact
+2-173559-A-39.wav,glass_breaking,impact,0.05298,"Silence",1.0000,true,"Breaking",0.9543,
+2-173607-A-39.wav,glass_breaking,impact,0.05269,"Silence",1.0000,true,"Coin (dropping)",0.9043,
+2-173618-A-39.wav,glass_breaking,impact,0.12958,"Breaking",0.6877,false,"Breaking",0.6877,
+2-250710-A-39.wav,glass_breaking,impact,0.04163,"Silence",1.0000,true,"Jingle bell",0.7139,
+1-20545-A-28.wav,snoring,,0.05322,"Silence",1.0000,true,"Breathing",0.9949,
+1-27403-A-28.wav,snoring,,0.08503,"Breathing",0.9999,false,"Breathing",0.9999,
+1-27405-A-28.wav,snoring,,0.04737,"Snoring",0.9828,false,"Snoring",0.9828,
+1-39937-A-28.wav,snoring,,0.02067,"Breathing",0.9994,false,"Breathing",0.9994,
+1-40621-A-28.wav,snoring,,0.01514,"Silence",1.0000,true,"Breathing",0.9999,
+1-40967-A-28.wav,snoring,,0.00546,"Breathing",0.9993,false,"Breathing",0.9993,
+1-47923-A-28.wav,snoring,,0.03148,"Breathing",0.9665,false,"Breathing",0.9665,
+1-53444-A-28.wav,snoring,,0.24092,"Breathing",1.0000,false,"Breathing",1.0000,
+2-110417-A-28.wav,snoring,,0.00603,"Silence",1.0000,true,"Breathing",0.9959,
+2-110417-B-28.wav,snoring,,0.01025,"Silence",1.0000,true,"Snoring",0.9804,
+2-114609-A-28.wav,snoring,,0.05443,"Breathing",0.9687,false,"Breathing",0.9687,
+2-114609-B-28.wav,snoring,,0.05598,"Breathing",0.9807,false,"Breathing",0.9807,
+2-117330-A-28.wav,snoring,,0.02247,"Silence",1.0000,true,"Breathing",0.9978,
+2-52001-A-28.wav,snoring,,0.01104,"Silence",1.0000,true,"Breathing",0.9998,
+2-52001-B-28.wav,snoring,,0.02117,"Snoring",1.0000,false,"Snoring",1.0000,
+2-80313-A-28.wav,snoring,,0.05333,"Snoring",0.9993,false,"Snoring",0.9993,
+1-20736-A-18.wav,toilet_flush,,0.25593,"Toilet flush",0.9999,false,"Toilet flush",0.9999,
+1-28005-A-18.wav,toilet_flush,,0.19450,"Toilet flush",0.9998,false,"Toilet flush",0.9998,
+1-30214-A-18.wav,toilet_flush,,0.05586,"Silence",1.0000,true,"Toilet flush",1.0000,
+1-46274-A-18.wav,toilet_flush,,0.03859,"Toilet flush",1.0000,false,"Toilet flush",1.0000,
+1-51170-A-18.wav,toilet_flush,,0.11828,"Toilet flush",0.9992,false,"Toilet flush",0.9992,
+1-53670-A-18.wav,toilet_flush,,0.02302,"Toilet flush",0.9984,false,"Toilet flush",0.9984,
+1-54752-A-18.wav,toilet_flush,,0.11659,"Toilet flush",0.9968,false,"Toilet flush",0.9968,
+1-56269-A-18.wav,toilet_flush,,0.07868,"Toilet flush",0.9998,false,"Toilet flush",0.9998,
+2-64332-A-18.wav,toilet_flush,,0.12867,"Toilet flush",1.0000,false,"Toilet flush",1.0000,
+2-65484-A-18.wav,toilet_flush,,0.14870,"Toilet flush",0.9938,false,"Toilet flush",0.9938,
+2-67422-A-18.wav,toilet_flush,,0.20097,"Toilet flush",0.9997,false,"Toilet flush",0.9997,
+2-70280-A-18.wav,toilet_flush,,0.07752,"Toilet flush",1.0000,false,"Toilet flush",1.0000,
+2-72677-A-18.wav,toilet_flush,,0.06702,"Toilet flush",0.9993,false,"Toilet flush",0.9993,
+2-74977-A-18.wav,toilet_flush,,0.04166,"Toilet flush",0.9870,false,"Toilet flush",0.9870,
+2-84943-A-18.wav,toilet_flush,,0.02435,"Toilet flush",0.9999,false,"Toilet flush",0.9999,
+2-85945-A-18.wav,toilet_flush,,0.05034,"Toilet flush",0.9994,false,"Toilet flush",0.9994,
+1-208757-A-2.wav,pig,,0.29193,"Pig",0.9555,false,"Pig",0.9555,
+1-208757-B-2.wav,pig,,0.10611,"Animal",0.9738,false,"Animal",0.9738,animal
+1-208757-C-2.wav,pig,,0.13597,"Animal",0.9981,false,"Animal",0.9981,animal
+1-208757-D-2.wav,pig,,0.17638,"Animal",0.9954,false,"Animal",0.9954,animal
+1-208757-E-2.wav,pig,,0.09473,"Animal",1.0000,false,"Animal",1.0000,animal
+1-260640-A-2.wav,pig,,0.20135,"Animal",0.9967,false,"Animal",0.9967,animal
+1-260640-B-2.wav,pig,,0.17846,"Animal",1.0000,false,"Animal",1.0000,animal
+1-260640-C-2.wav,pig,,0.29043,"Animal",0.9500,false,"Animal",0.9500,animal
+2-158746-A-2.wav,pig,,0.40468,"Animal",0.9998,false,"Animal",0.9998,animal
+2-158746-B-2.wav,pig,,0.28355,"Animal",0.9992,false,"Animal",0.9992,animal
+2-158746-C-2.wav,pig,,0.20132,"Animal",0.9998,false,"Animal",0.9998,animal
+2-158746-D-2.wav,pig,,0.16022,"Animal",0.9373,false,"Animal",0.9373,animal
+2-166644-A-2.wav,pig,,0.17857,"Animal",0.9977,false,"Animal",0.9977,animal
+2-166644-B-2.wav,pig,,0.05862,"Animal",0.9998,false,"Animal",0.9998,animal
+2-166644-C-2.wav,pig,,0.09990,"Roaring cats (lions, tigers)",0.9777,false,"Roaring cats (lions, tigers)",0.9777,
+2-37870-A-2.wav,pig,,0.07173,"Pig",0.9966,false,"Pig",0.9966,
+1-21896-A-35.wav,washing_machine,,0.14770,"Engine",0.7343,false,"Engine",0.7343,
+1-23996-A-35.wav,washing_machine,,0.14254,"Vehicle",0.9300,false,"Vehicle",0.9300,
+1-23996-B-35.wav,washing_machine,,0.22071,"Vehicle",0.8784,false,"Vehicle",0.8784,
+1-27165-A-35.wav,washing_machine,,0.09240,"Vehicle",0.6921,false,"Vehicle",0.6921,
+1-27166-A-35.wav,washing_machine,,0.18964,"Vacuum cleaner",0.8509,false,"Vacuum cleaner",0.8509,
+1-32373-A-35.wav,washing_machine,,0.19199,"Jackhammer",0.4943,false,"Jackhammer",0.4943,
+1-32373-B-35.wav,washing_machine,,0.17740,"Pump (liquid)",0.7440,false,"Pump (liquid)",0.7440,
+1-49098-A-35.wav,washing_machine,,0.11285,"Silence",1.0000,true,"Vehicle",0.7315,
+2-102567-A-35.wav,washing_machine,,0.24425,"Vehicle",0.8540,false,"Vehicle",0.8540,
+2-102567-B-35.wav,washing_machine,,0.04224,"Mechanisms",0.8294,false,"Mechanisms",0.8294,
+2-102567-C-35.wav,washing_machine,,0.14941,"Vehicle",0.8052,false,"Vehicle",0.8052,
+2-102567-D-35.wav,washing_machine,,0.27506,"Vehicle",0.7817,false,"Vehicle",0.7817,
+2-102568-A-35.wav,washing_machine,,0.03701,"Sewing machine",0.6696,false,"Sewing machine",0.6696,
+2-121909-A-35.wav,washing_machine,,0.17348,"Vehicle",0.6565,false,"Vehicle",0.6565,
+2-51173-A-35.wav,washing_machine,,0.14576,"Vehicle",0.8838,false,"Vehicle",0.8838,
+2-59241-A-35.wav,washing_machine,,0.10475,"Vehicle",0.6348,false,"Vehicle",0.6348,
+1-21934-A-38.wav,clock_tick,,0.02761,"Clock",0.8046,false,"Clock",0.8046,
+1-21935-A-38.wav,clock_tick,,0.02733,"Clock",0.9778,false,"Clock",0.9778,
+1-35687-A-38.wav,clock_tick,,0.00901,"Mechanisms",0.6059,false,"Mechanisms",0.6059,
+1-42139-A-38.wav,clock_tick,,0.05066,"Mechanisms",0.8486,false,"Mechanisms",0.8486,
+1-48413-A-38.wav,clock_tick,,0.01607,"Clock",0.9627,false,"Clock",0.9627,
+1-57163-A-38.wav,clock_tick,,0.01173,"Clock",0.9778,false,"Clock",0.9778,
+1-62849-A-38.wav,clock_tick,,0.00935,"Clock",0.6492,false,"Clock",0.6492,
+1-62850-A-38.wav,clock_tick,,0.00734,"Silence",0.7740,true,"Speech",0.3325,human
+2-119748-A-38.wav,clock_tick,,0.01250,"Music",0.5230,false,"Music",0.5230,
+2-127108-A-38.wav,clock_tick,,0.00579,"Silence",0.9955,true,"Clock",0.9666,
+2-131943-A-38.wav,clock_tick,,0.03154,"Livestock, farm animals, working animals",0.6323,false,"Livestock, farm animals, working animals",0.6323,
+2-134700-A-38.wav,clock_tick,,0.00873,"Turkey",0.5267,false,"Turkey",0.5267,
+2-135728-A-38.wav,clock_tick,,0.01578,"Camera",0.8113,false,"Camera",0.8113,
+2-140147-A-38.wav,clock_tick,,0.02253,"Wood",0.5459,false,"Wood",0.5459,
+2-141584-A-38.wav,clock_tick,,0.00790,"Animal",0.6708,false,"Animal",0.6708,animal
+2-88724-A-38.wav,clock_tick,,0.01191,"Clock",0.8112,false,"Clock",0.8112,
+1-26143-A-21.wav,sneezing,human,0.04055,"Silence",1.0000,true,"Cough",0.9208,human
+1-29680-A-21.wav,sneezing,human,0.03283,"Silence",1.0000,true,"Speech",0.9782,human
+1-31748-A-21.wav,sneezing,human,0.01980,"Silence",1.0000,true,"Sneeze",0.5800,human
+1-47273-A-21.wav,sneezing,human,0.01134,"Silence",1.0000,true,"Sneeze",0.9948,human
+1-47274-A-21.wav,sneezing,human,0.06881,"Silence",1.0000,true,"Sneeze",0.8269,human
+1-54505-A-21.wav,sneezing,human,0.07108,"Silence",1.0000,true,"Speech",0.8556,human
+1-59324-A-21.wav,sneezing,human,0.05113,"Silence",1.0000,true,"Grunt",0.8178,
+1-81883-A-21.wav,sneezing,human,0.06349,"Silence",1.0000,true,"Sneeze",0.9924,human
+2-109505-A-21.wav,sneezing,human,0.09950,"Silence",1.0000,true,"Sneeze",0.0990,human
+2-118104-A-21.wav,sneezing,human,0.05591,"Silence",1.0000,true,"Sneeze",0.9953,human
+2-119102-A-21.wav,sneezing,human,0.04210,"Silence",1.0000,true,"Sneeze",0.9750,human
+2-128631-A-21.wav,sneezing,human,0.02406,"Silence",1.0000,true,"Sneeze",0.9209,human
+2-130978-A-21.wav,sneezing,human,0.05817,"Silence",1.0000,true,"Sigh",0.6744,
+2-130979-A-21.wav,sneezing,human,0.06605,"Silence",1.0000,true,"Snort",0.8619,
+2-82538-A-21.wav,sneezing,human,0.10811,"Silence",1.0000,true,"Sneeze",0.5365,human
+2-93030-A-21.wav,sneezing,human,0.07170,"Silence",1.0000,true,"Speech",0.9389,human
+1-26806-A-1.wav,rooster,,0.15987,"Silence",1.0000,true,"Animal",0.9387,animal
+1-27724-A-1.wav,rooster,,0.08055,"Silence",1.0000,true,"Squeal",0.6005,
+1-34119-A-1.wav,rooster,,0.01962,"Silence",1.0000,true,"Animal",0.9973,animal
+1-34119-B-1.wav,rooster,,0.01813,"Silence",1.0000,true,"Animal",0.9981,animal
+1-39923-A-1.wav,rooster,,0.13009,"Silence",1.0000,true,"Animal",1.0000,animal
+1-40730-A-1.wav,rooster,,0.10517,"Silence",1.0000,true,"Animal",0.9961,animal
+1-43382-A-1.wav,rooster,,0.17616,"Silence",1.0000,true,"Animal",1.0000,animal
+1-44831-A-1.wav,rooster,,0.05636,"Silence",1.0000,true,"Animal",0.9924,animal
+2-100786-A-1.wav,rooster,,0.14418,"Silence",1.0000,true,"Animal",0.9952,animal
+2-65750-A-1.wav,rooster,,0.14997,"Silence",1.0000,true,"Animal",0.9781,animal
+2-71162-A-1.wav,rooster,,0.05967,"Silence",1.0000,true,"Animal",0.9997,animal
+2-81270-A-1.wav,rooster,,0.10673,"Animal",0.9999,false,"Animal",0.9999,animal
+2-95035-A-1.wav,rooster,,0.03503,"Silence",1.0000,true,"Animal",0.9968,animal
+2-95258-A-1.wav,rooster,,0.09336,"Silence",1.0000,true,"Animal",1.0000,animal
+2-95258-B-1.wav,rooster,,0.10603,"Silence",1.0000,true,"Animal",0.9997,animal
+2-96460-A-1.wav,rooster,,0.08821,"Silence",1.0000,true,"Animal",0.8449,animal
+1-28135-A-11.wav,sea_waves,,0.10069,"Ocean",0.9930,false,"Ocean",0.9930,
+1-28135-B-11.wav,sea_waves,,0.09679,"Ocean",0.9843,false,"Ocean",0.9843,
+1-39901-A-11.wav,sea_waves,,0.09147,"Rowboat, canoe, kayak",0.9598,false,"Rowboat, canoe, kayak",0.9598,
+1-39901-B-11.wav,sea_waves,,0.09192,"Boat, Water vehicle",0.9237,false,"Boat, Water vehicle",0.9237,
+1-43760-A-11.wav,sea_waves,,0.08344,"Stream",0.9891,false,"Stream",0.9891,
+1-61252-A-11.wav,sea_waves,,0.11371,"Ocean",0.9766,false,"Ocean",0.9766,
+1-91359-A-11.wav,sea_waves,,0.13511,"Water",0.8455,false,"Water",0.8455,
+1-91359-B-11.wav,sea_waves,,0.13138,"Ocean",0.7773,false,"Ocean",0.7773,
+2-102852-A-11.wav,sea_waves,,0.08998,"Stream",0.9943,false,"Stream",0.9943,
+2-124662-A-11.wav,sea_waves,,0.05966,"Vehicle",0.8475,false,"Vehicle",0.8475,
+2-125966-A-11.wav,sea_waves,,0.06910,"Rowboat, canoe, kayak",0.8725,false,"Rowboat, canoe, kayak",0.8725,
+2-132157-A-11.wav,sea_waves,,0.07875,"Stream",0.8133,false,"Stream",0.8133,
+2-132157-B-11.wav,sea_waves,,0.08105,"Stream",0.9905,false,"Stream",0.9905,
+2-133863-A-11.wav,sea_waves,,0.09084,"Ocean",0.9462,false,"Ocean",0.9462,
+2-137162-A-11.wav,sea_waves,,0.11690,"Ocean",0.9769,false,"Ocean",0.9769,
+2-155801-A-11.wav,sea_waves,,0.09712,"Water",0.9551,false,"Water",0.9551,
+1-31482-A-42.wav,siren,alert,0.23938,"Opera",0.8968,false,"Opera",0.8968,
+1-31482-B-42.wav,siren,alert,0.24210,"Emergency vehicle",0.7886,false,"Emergency vehicle",0.7886,alert
+1-54084-A-42.wav,siren,alert,0.08721,"Siren",0.9998,false,"Siren",0.9998,alert
+1-76831-A-42.wav,siren,alert,0.43323,"Alarm",0.9855,false,"Alarm",0.9855,notification
+1-76831-B-42.wav,siren,alert,0.43051,"Siren",0.9999,false,"Siren",0.9999,alert
+1-76831-C-42.wav,siren,alert,0.42498,"Siren",1.0000,false,"Siren",1.0000,alert
+1-76831-D-42.wav,siren,alert,0.46063,"Alarm",0.9901,false,"Alarm",0.9901,notification
+1-76831-E-42.wav,siren,alert,0.43917,"Siren",0.9990,false,"Siren",0.9990,alert
+2-43802-A-42.wav,siren,alert,0.20179,"Fire engine, fire truck (siren)",0.9363,false,"Fire engine, fire truck (siren)",0.9363,alert
+2-43806-A-42.wav,siren,alert,0.16974,"Police car (siren)",0.8824,false,"Police car (siren)",0.8824,alert
+2-70052-A-42.wav,siren,alert,0.40423,"Emergency vehicle",0.8215,false,"Emergency vehicle",0.8215,alert
+2-70052-B-42.wav,siren,alert,0.26822,"Silence",1.0000,true,"Emergency vehicle",0.8325,alert
+2-70936-A-42.wav,siren,alert,0.35729,"Siren",0.9890,false,"Siren",0.9890,alert
+2-70938-A-42.wav,siren,alert,0.21844,"Silence",1.0000,true,"Siren",0.9990,alert
+2-70939-A-42.wav,siren,alert,0.42344,"Siren",0.9090,false,"Siren",0.9090,alert
+2-72688-A-42.wav,siren,alert,0.22593,"Siren",0.9999,false,"Siren",0.9999,alert
+1-34094-A-5.wav,cat,animal,0.09693,"Cat",0.9990,false,"Cat",0.9990,animal
+1-34094-B-5.wav,cat,animal,0.05723,"Animal",0.9997,false,"Animal",0.9997,animal
+1-47819-A-5.wav,cat,animal,0.00826,"Animal",0.9930,false,"Animal",0.9930,animal
+1-47819-B-5.wav,cat,animal,0.00845,"Animal",0.9964,false,"Animal",0.9964,animal
+1-47819-C-5.wav,cat,animal,0.00354,"Animal",0.9997,false,"Animal",0.9997,animal
+1-56380-A-5.wav,cat,animal,0.07034,"Crying, sobbing",0.9448,false,"Crying, sobbing",0.9448,human
+1-56380-B-5.wav,cat,animal,0.03494,"Silence",1.0000,true,"Cat",0.9943,animal
+1-79113-A-5.wav,cat,animal,0.01387,"Silence",1.0000,true,"Animal",0.9963,animal
+2-110010-A-5.wav,cat,animal,0.04556,"Silence",1.0000,true,"Cat",0.8838,animal
+2-110011-A-5.wav,cat,animal,0.19458,"Silence",1.0000,true,"Speech",0.3090,human
+2-69131-A-5.wav,cat,animal,0.10773,"Silence",0.9915,true,"Cat",0.9837,animal
+2-69131-B-5.wav,cat,animal,0.15361,"Animal",0.8654,false,"Animal",0.8654,animal
+2-82274-A-5.wav,cat,animal,0.03349,"Animal",1.0000,false,"Animal",1.0000,animal
+2-82274-B-5.wav,cat,animal,0.03384,"Animal",0.9936,false,"Animal",0.9936,animal
+2-83934-A-5.wav,cat,animal,0.06607,"Animal",0.9782,false,"Animal",0.9782,animal
+2-83934-B-5.wav,cat,animal,0.05139,"Animal",0.9996,false,"Animal",0.9996,animal
+1-51805-A-33.wav,door_wood_creaks,,0.06995,"Crying, sobbing",0.9845,false,"Crying, sobbing",0.9845,human
+1-51805-B-33.wav,door_wood_creaks,,0.05505,"Silence",1.0000,true,"Music",0.7756,
+1-51805-C-33.wav,door_wood_creaks,,0.01620,"Silence",1.0000,true,"Domestic animals, pets",0.8501,animal
+1-51805-D-33.wav,door_wood_creaks,,0.04053,"Fart",0.9460,false,"Fart",0.9460,
+1-51805-E-33.wav,door_wood_creaks,,0.02400,"Domestic animals, pets",0.6913,false,"Domestic animals, pets",0.6913,animal
+1-51805-F-33.wav,door_wood_creaks,,0.02879,"Fart",0.9943,false,"Fart",0.9943,
+1-51805-G-33.wav,door_wood_creaks,,0.04419,"Silence",1.0000,true,"Fart",0.9599,
+1-51805-H-33.wav,door_wood_creaks,,0.02479,"Silence",0.9279,true,"Buzzer",0.7941,notification
+2-123712-A-33.wav,door_wood_creaks,,0.03129,"Silence",1.0000,true,"Beep, bleep",0.7427,notification
+2-70344-A-33.wav,door_wood_creaks,,0.02876,"Silence",1.0000,true,"Vehicle",0.2048,
+2-70366-A-33.wav,door_wood_creaks,,0.05975,"Silence",1.0000,true,"Music",0.8601,
+2-70367-A-33.wav,door_wood_creaks,,0.08546,"Silence",1.0000,true,"Engine",0.2720,
+2-7321-A-33.wav,door_wood_creaks,,0.04151,"Water",0.9372,false,"Water",0.9372,
+2-87780-A-33.wav,door_wood_creaks,,0.00836,"Silence",1.0000,true,"Door",0.4877,
+2-91912-A-33.wav,door_wood_creaks,,0.01844,"Animal",0.8079,false,"Animal",0.8079,animal
+2-91912-B-33.wav,door_wood_creaks,,0.05430,"Fart",0.7565,false,"Fart",0.7565,
+1-57316-A-13.wav,crickets,,0.03548,"Rattle (instrument)",0.9608,false,"Rattle (instrument)",0.9608,
+1-57318-A-13.wav,crickets,,0.02219,"Rattle (instrument)",0.9941,false,"Rattle (instrument)",0.9941,
+1-59102-A-13.wav,crickets,,0.12977,"Snake",0.9773,false,"Snake",0.9773,
+1-65483-A-13.wav,crickets,,0.02325,"Insect",0.9319,false,"Insect",0.9319,
+1-7456-A-13.wav,crickets,,0.04584,"Rain",0.8293,false,"Rain",0.8293,
+1-80840-A-13.wav,crickets,,0.00659,"Insect",0.7102,false,"Insect",0.7102,
+1-80841-A-13.wav,crickets,,0.00398,"White noise",0.6018,true,"Insect",0.2898,
+1-9841-A-13.wav,crickets,,0.00805,"Stream",0.6702,false,"Stream",0.6702,
+2-106019-A-13.wav,crickets,,0.04875,"Animal",0.9958,false,"Animal",0.9958,animal
+2-110613-A-13.wav,crickets,,0.08671,"Alarm",0.6434,false,"Alarm",0.6434,notification
+2-125821-A-13.wav,crickets,,0.03063,"Animal",0.4459,false,"Animal",0.4459,animal
+2-125875-A-13.wav,crickets,,0.08276,"Vehicle",0.8229,false,"Vehicle",0.8229,
+2-80844-A-13.wav,crickets,,0.00755,"Cricket",0.8834,false,"Cricket",0.8834,
+2-83270-A-13.wav,crickets,,0.02038,"Alarm",0.9652,false,"Alarm",0.9652,notification
+2-85139-A-13.wav,crickets,,0.04290,"Animal",0.3937,false,"Animal",0.3937,animal
+2-96033-A-13.wav,crickets,,0.07430,"Animal",0.4630,false,"Animal",0.4630,animal

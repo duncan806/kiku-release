@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--
+      The renderer only ever loads its own bundle.
+
+      `connect-src` is the belt-and-braces version of Kiku's core promise: in a
+      production build it is 'none', so this window physically cannot send
+      anything anywhere and no future bug can turn it into an uploader. In dev it
+      is widened just enough for the Vite HMR socket. See electron.vite.config.ts.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src %KIKU_CSP_CONNECT_SRC%; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Kiku</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

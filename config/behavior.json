@@ -1,0 +1,102 @@
+{
+  "$comment": "Single source of truth for Kiku sound->behaviour mapping. Labels are AudioSet display names as emitted by YAMNet; comma-separated synonyms in a model label are matched alias-by-alias, so 'Smoke detector' here matches YAMNet's 'Smoke detector, smoke alarm'. Group membership was extended from measured recall gaps - see docs/calibration.md. Zero values under thresholds are DELIBERATE placeholders meaning 'not measured yet', and are treated as 'disabled' by the runtime. Do not invent production thresholds here - measure them first.",
+  "version": 4,
+  "groups": {
+    "notification": [
+      "Doorbell",
+      "Ding-dong",
+      "Microwave oven",
+      "Alarm",
+      "Alarm clock",
+      "Bell",
+      "Telephone bell ringing",
+      "Ringtone",
+      "Buzzer",
+      "Beep, bleep"
+    ],
+    "alert": [
+      "Siren",
+      "Civil defense siren",
+      "Emergency vehicle",
+      "Ambulance (siren)",
+      "Police car (siren)",
+      "Fire engine, fire truck (siren)",
+      "Fire alarm",
+      "Smoke detector",
+      "Smoke alarm"
+    ],
+    "human": [
+      "Speech",
+      "Shout",
+      "Screaming",
+      "Baby cry",
+      "Crying, sobbing",
+      "Knock",
+      "Laughter",
+      "Cough",
+      "Sneeze",
+      "Applause",
+      "Clapping"
+    ],
+    "animal": ["Dog", "Bark", "Howl", "Cat", "Meow", "Animal", "Domestic animals, pets"],
+    "impact": ["Glass", "Shatter", "Slam", "Thump", "Thud", "Crash", "Bang"]
+  },
+  "urgency": {
+    "notification": 2,
+    "alert": 3,
+    "human": 2,
+    "animal": 1,
+    "impact": 3
+  },
+  "state_by_group": {
+    "notification": "run_to_door",
+    "alert": "startle",
+    "human": "turn_around",
+    "animal": "sign",
+    "impact": "startle"
+  },
+  "ignore": {
+    "$comment": "AudioSet classes that describe the room rather than an event. YAMNet always returns a top-1 label, so without this every frame of ordinary room tone becomes a \"Silence\" event and the mascot reacts continuously to nothing. These are skipped and the next highest-scoring label is used instead.",
+    "labels": [
+      "Silence",
+      "Inside, small room",
+      "Inside, large room or hall",
+      "Inside, public space",
+      "Outside, urban or manmade",
+      "Outside, rural or natural",
+      "Environmental noise",
+      "Noise",
+      "White noise",
+      "Pink noise",
+      "Static",
+      "Hum",
+      "Mains hum",
+      "Throbbing",
+      "Echo",
+      "Sound effect",
+      "Field recording"
+    ]
+  },
+  "thresholds": {
+    "$comment": "MEASURED, not guessed - see docs/calibration.md. loudness_rms is still 0 because ESC-50 gain levels are not a real microphone in a real room; it has to be measured on-device.",
+    "loudness_rms": 0,
+    "class_score": 0.3,
+    "nn_cosine": 0.62
+  },
+  "windows_seconds": {
+    "missed_after": 0,
+    "desensitize": 0,
+    "log_retention_hours": 0
+  },
+  "feedback": {
+    "$comment": "Cadence values are product decisions about how often interrupting someone is acceptable, so they ship with real defaults. low_confidence_below is a measurement and follows the usual rule: 0 means not measured yet, so that trigger stays off.",
+    "ask_on_unknown_group": true,
+    "ask_on_novel_label": true,
+    "low_confidence_below": 0,
+    "periodic_every_n_events": 12,
+    "cooldown_seconds": 90,
+    "max_asks_per_hour": 6,
+    "prompt_timeout_seconds": 45
+  },
+  "user_taught": {}
+}
